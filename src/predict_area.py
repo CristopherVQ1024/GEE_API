@@ -203,7 +203,18 @@ def main():
     print(f"Escenas: {n0} + {n1}; píxeles válidos {valid.mean():.0%}", flush=True)
 
     models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
-    prob = predict_mosaic(models, feats, dev, a.tta)
+    n_ch = len(models[0]["norm_stats"]["mean"])
+    x_in = feats
+    if n_ch > feats.shape[0]:
+        from src.s1_features import fetch, init
+        init()
+        try:
+            s1 = fetch(crs, transform, size_px, size_px, *a.years)
+        except Exception as e:
+            raise SystemExit(f"Sin Sentinel-1 VV+VH para {a.years[0]} o {a.years[1]} en esta zona: {str(e)[:120]}")
+        print(f"Sentinel-1 {a.years[0]} y {a.years[1]}: píxeles sin dato {np.isnan(s1).mean():.1%}", flush=True)
+        x_in = np.concatenate([feats, s1[: n_ch - feats.shape[0]]])
+    prob = predict_mosaic(models, x_in, dev, a.tta)
     prob[~valid] = 0
 
     qrows = tile_quality(feats, prob)

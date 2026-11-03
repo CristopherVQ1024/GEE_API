@@ -1,0 +1,63 @@
+{
+ "nombre": "hindcast_v8a_2022_2023_5",
+ "centro": [
+  -69.6224,
+  -12.7589
+ ],
+ "lado_km": 5.12,
+ "anios": [
+  2022,
+  2023
+ ],
+ "escenas": [
+  17,
+  22
+ ],
+ "validos": 1.0,
+ "modelo": "outputs/v8a/checkpoints",
+ "umbral": 0.5,
+ "tta": false,
+ "n_detecciones": 0,
+ "n_baja_confianza": 0,
+ "area_detectada_ha": 0,
+ "cuadros_no_evaluables": 0,
+ "cuadros": [
+  {
+   "fila": 0,
+   "col": 0,
+   "ruido_dNDFI": 0.0371,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.0,
+   "frac_detectada": 0.0
+  },
+  {
+   "fila": 0,
+   "col": 1,
+   "ruido_dNDFI": 0.0349,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.0,
+   "frac_detectada": 0.0
+  },
+  {
+   "fila": 1,
+   "col": 0,
+   "ruido_dNDFI": 0.0318,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.0,
+   "frac_detectada": 0.0
+  },
+  {
+   "fila": 1,
+   "col": 1,
+   "ruido_dNDFI": 0.0369,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.0,
+   "frac_detectada": 0.0
+  }
+ ],
+ "detecciones": []
+}

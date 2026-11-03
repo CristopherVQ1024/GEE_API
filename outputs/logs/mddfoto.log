@@ -1,0 +1,64 @@
+===== 08:14:35 build
+        block_id       kind     lon     lat  anthro   mine  forest
+0   32719_37_852  concesion -70.064 -11.490   0.000  0.000   1.000
+1   32719_33_854  concesion -70.438 -11.303   0.000  0.000   0.999
+2   32719_38_854  concesion -69.969 -11.305   0.005  0.000   0.965
+3   32719_37_848  concesion -70.065 -11.861   0.000  0.000   0.995
+4   32719_32_841  concesion -70.539 -12.506   0.049  0.000   0.855
+5   32719_39_848  concesion -69.877 -11.861   0.001  0.000   0.994
+6   32719_44_854   frontera -69.406 -11.307   0.320  0.000   0.680
+7   32719_47_845   frontera -69.125 -12.140   0.268  0.000   0.728
+8   32719_45_852   frontera -69.312 -11.492   0.290  0.000   0.683
+9   32719_32_839    mineria -70.540 -12.692   0.290  0.211   0.647
+10  32719_44_841    mineria -69.408 -12.511   0.178  0.040   0.751
+11  32719_35_841    mineria -70.256 -12.508   0.043  0.035   0.944
+  32719_37_852: escenas 19+28, RAM pico del worker 2.8 GB
+[1/12] 32719_37_852 ok
+  32719_33_854: escenas 19+28, RAM pico del worker 2.9 GB
+[2/12] 32719_33_854 ok
+  32719_38_854: escenas 19+28, RAM pico del worker 3.8 GB
+[3/12] 32719_38_854 ok
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32719_37_848: escenas 20+32, RAM pico del worker 4.0 GB
+[4/12] 32719_37_848 ok
+  32719_32_841: escenas 18+30, RAM pico del worker 4.3 GB
+[5/12] 32719_32_841 ok
+  32719_44_854: escenas 41+50, RAM pico del worker 3.4 GB
+[6/12] 32719_44_854 ok
+  32719_39_848: escenas 22+33, RAM pico del worker 4.4 GB
+[7/12] 32719_39_848 ok
+  32719_47_845: escenas 21+26, RAM pico del worker 3.7 GB
+[8/12] 32719_47_845 ok
+  32719_45_852: escenas 21+28, RAM pico del worker 2.8 GB
+[9/12] 32719_45_852 ok
+  32719_44_841: escenas 21+26, RAM pico del worker 3.6 GB
+[10/12] 32719_44_841 ok
+  32719_32_839: escenas 18+31, RAM pico del worker 4.1 GB
+[11/12] 32719_32_839 ok
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32719_35_841: escenas 18+30, RAM pico del worker 4.0 GB
+[12/12] 32719_35_841 ok
+192 parches -> data/mddfoto
+split  kind     
+test   concesion    32
+       frontera     16
+       mineria      16
+train  concesion    64
+       frontera     32
+       mineria      32
+dtype: int64
+===== 08:29:55 chips
+Esri Wayback: [('2024-06-06', '12428'), ('2026-10-29', '43291')]
+[20/192] mddfoto_32719_33_854_r0_c3 ok
+[40/192] mddfoto_32719_38_854_r1_c3 ok
+[60/192] mddfoto_32719_37_848_r2_c3 ok
+[80/192] mddfoto_32719_32_841_r3_c3 ok
+[100/192] mddfoto_32719_39_848_r0_c3 ok
+[120/192] mddfoto_32719_47_845_r1_c3 ok
+[140/192] mddfoto_32719_45_852_r2_c3 ok
+[160/192] mddfoto_32719_44_841_r3_c3 ok
+[180/192] mddfoto_32719_35_841_r0_c3 ok
+fin -> data/mddfoto/chips
+===== fin 09:16:27

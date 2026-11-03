@@ -1,0 +1,12 @@
+hindcast_peru_2022_2023_1: DETER 23 polígonos (39.5 ha), con detección 4; detecciones 11, tocan alerta 6, ha sin alerta 1.60
+hindcast_peru_2022_2023_2: DETER 28 polígonos (33.7 ha), con detección 0; detecciones 7, tocan alerta 0, ha sin alerta 1.46
+hindcast_peru_2022_2023_3: DETER 13 polígonos (24.9 ha), con detección 1; detecciones 11, tocan alerta 1, ha sin alerta 2.19
+hindcast_peru_2022_2023_4: DETER 14 polígonos (22.5 ha), con detección 2; detecciones 17, tocan alerta 2, ha sin alerta 4.11
+hindcast_peru_2022_2023_5: DETER 17 polígonos (17.0 ha), con detección 0; detecciones 13, tocan alerta 0, ha sin alerta 4.09
+hindcast_peru_2022_2023_6: DETER 17 polígonos (12.5 ha), con detección 0; detecciones 1, tocan alerta 0, ha sin alerta 0.05
+
+=== Total ===
+Recall de polígonos DETER: 7/112 = 0.06 (IC95 0.03–0.12)
+Área DETER cubierta: 3.2/150.2 ha
+Detecciones que tocan una alerta DETER: 9/60 (el resto NO es necesariamente falsa: DETER no ve < 3 ha)
+Ha detectadas sin alerta: 13.5 en 157 km² = 0.09 ha/km²

@@ -1,0 +1,65 @@
+patch_id,label,nota,origen
+mddfoto23_32719_32_841_r0_c0,no,,claude_primera_pasada
+mddfoto23_32719_32_841_r0_c1,no,,claude_primera_pasada
+mddfoto23_32719_32_841_r0_c2,no,,claude_primera_pasada
+mddfoto23_32719_32_841_r0_c3,no,,claude_primera_pasada
+mddfoto23_32719_32_841_r1_c0,otro,rio y claros de chacra,claude_primera_pasada
+mddfoto23_32719_32_841_r1_c1,otro,rio y chacra,claude_primera_pasada
+mddfoto23_32719_32_841_r1_c2,otro,chacras nuevas junto al rio,claude_primera_pasada
+mddfoto23_32719_32_841_r1_c3,no,,claude_primera_pasada
+mddfoto23_32719_32_841_r2_c0,otro,rio,claude_primera_pasada
+mddfoto23_32719_32_841_r2_c1,otro,rio,claude_primera_pasada
+mddfoto23_32719_32_841_r2_c2,otro,rio y chacras,claude_primera_pasada
+mddfoto23_32719_32_841_r2_c3,no,,claude_primera_pasada
+mddfoto23_32719_32_841_r3_c0,dudoso,"perdida leve y dispersa en todo el parche, puede ser fenologia",claude_primera_pasada
+mddfoto23_32719_32_841_r3_c1,dudoso,perdida leve dispersa y cambio de rio,claude_primera_pasada
+mddfoto23_32719_32_841_r3_c2,otro,rio y chacra pequena,claude_primera_pasada
+mddfoto23_32719_32_841_r3_c3,otro,rio y chacras,claude_primera_pasada
+mddfoto23_32719_33_854_r0_c0,dudoso,"perdida difusa arriba a la izquierda, 2024 con bruma",claude_primera_pasada
+mddfoto23_32719_33_854_r0_c1,no,perdida difusa por bruma de 2024,claude_primera_pasada
+mddfoto23_32719_33_854_r0_c2,si,"red de caminos de extraccion nueva, se ve en dNDFI y en Esri 2024",claude_primera_pasada
+mddfoto23_32719_33_854_r0_c3,si,red de caminos de extraccion nueva en dNDFI,claude_primera_pasada
+mddfoto23_32719_33_854_r1_c0,dudoso,"perdida difusa, 2024 con bruma",claude_primera_pasada
+mddfoto23_32719_33_854_r1_c1,no,perdida difusa por bruma de 2024,claude_primera_pasada
+mddfoto23_32719_33_854_r1_c2,si,"caminos de extraccion nuevos con patios, coinciden con Esri 2024",claude_primera_pasada
+mddfoto23_32719_33_854_r1_c3,si,"caminos de extraccion nuevos, coinciden con Esri 2024",claude_primera_pasada
+mddfoto23_32719_33_854_r2_c0,dudoso,"perdida difusa, 2024 con bruma",claude_primera_pasada
+mddfoto23_32719_33_854_r2_c1,dudoso,"perdida difusa en manchas, 2024 con bruma",claude_primera_pasada
+mddfoto23_32719_33_854_r2_c2,si,"red de caminos de extraccion con patios, coincide con Esri 2024",claude_primera_pasada
+mddfoto23_32719_33_854_r2_c3,si,"caminos de extraccion con patios, coinciden con Esri 2024",claude_primera_pasada
+mddfoto23_32719_33_854_r3_c0,dudoso,"perdida difusa, 2024 con bruma",claude_primera_pasada
+mddfoto23_32719_33_854_r3_c1,dudoso,perdida difusa en manchas,claude_primera_pasada
+mddfoto23_32719_33_854_r3_c2,si,"red de caminos y patios de extraccion, coincide con Esri 2024",claude_primera_pasada
+mddfoto23_32719_33_854_r3_c3,si,"red de caminos de extraccion, coincide con Esri 2024",claude_primera_pasada
+mddfoto23_32719_37_852_r0_c0,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r0_c1,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r0_c2,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r0_c3,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r1_c0,dudoso,mancha de perdida leve arriba a la izquierda,claude_primera_pasada
+mddfoto23_32719_37_852_r1_c1,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r1_c2,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r1_c3,no,,claude_primera_pasada
+mddfoto23_32719_37_852_r2_c0,si,red de caminos de extraccion nueva en 2024,claude_primera_pasada
+mddfoto23_32719_37_852_r2_c1,si,caminos de extraccion nuevos en 2024,claude_primera_pasada
+mddfoto23_32719_37_852_r2_c2,si,caminos de extraccion y patios nuevos en 2024,claude_primera_pasada
+mddfoto23_32719_37_852_r2_c3,dudoso,perdida leve en manchas abajo,claude_primera_pasada
+mddfoto23_32719_37_852_r3_c0,si,red de caminos de extraccion con patio nueva en 2024,claude_primera_pasada
+mddfoto23_32719_37_852_r3_c1,si,red de caminos de extraccion nueva en 2024,claude_primera_pasada
+mddfoto23_32719_37_852_r3_c2,si,caminos de extraccion nuevos en 2024,claude_primera_pasada
+mddfoto23_32719_37_852_r3_c3,no,caminos de extraccion de 2023 que se recuperan en 2024,claude_primera_pasada
+mddfoto23_32719_38_854_r0_c0,otro,"quebrada, perdida difusa por bruma",claude_primera_pasada
+mddfoto23_32719_38_854_r0_c1,si,caminos de extraccion nuevos en el borde superior,claude_primera_pasada
+mddfoto23_32719_38_854_r0_c2,si,caminos de extraccion nuevos en 2024,claude_primera_pasada
+mddfoto23_32719_38_854_r0_c3,si,red de caminos de extraccion con patios nueva en 2024,claude_primera_pasada
+mddfoto23_32719_38_854_r1_c0,otro,"rio, perdida difusa",claude_primera_pasada
+mddfoto23_32719_38_854_r1_c1,no,,claude_primera_pasada
+mddfoto23_32719_38_854_r1_c2,dudoso,perdida leve en manchas,claude_primera_pasada
+mddfoto23_32719_38_854_r1_c3,si,caminos de extraccion nuevos en 2024,claude_primera_pasada
+mddfoto23_32719_38_854_r2_c0,otro,"rio, perdida difusa por bruma",claude_primera_pasada
+mddfoto23_32719_38_854_r2_c1,otro,rio,claude_primera_pasada
+mddfoto23_32719_38_854_r2_c2,otro,rio,claude_primera_pasada
+mddfoto23_32719_38_854_r2_c3,si,camino de extraccion nuevo en 2024,claude_primera_pasada
+mddfoto23_32719_38_854_r3_c0,no,perdida difusa por bruma,claude_primera_pasada
+mddfoto23_32719_38_854_r3_c1,dudoso,manchas de perdida difusa,claude_primera_pasada
+mddfoto23_32719_38_854_r3_c2,no,perdida difusa por bruma,claude_primera_pasada
+mddfoto23_32719_38_854_r3_c3,otro,rio y perdida difusa en manchas,claude_primera_pasada

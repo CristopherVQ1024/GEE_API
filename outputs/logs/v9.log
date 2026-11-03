@@ -1,0 +1,26 @@
+===== 2026-11-03 09:58:24 mascaras y metadata v9
+               n  pos  noisy
+label origen                
+no    claude  61  0.0      0
+otro  claude  63  0.0      9
+115 parches fotointerpretados + base data/processed/patches_metadata_v4.csv -> data/processed/patches_metadata_v9_tmp.csv
+               n     pos  noisy
+label origen                   
+no    claude  19  0.0000      0
+otro  claude  14  0.0000      0
+si    claude  19  0.0144      0
+52 parches fotointerpretados + base data/processed/patches_metadata_v9_tmp.csv -> data/processed/patches_metadata_v9.csv
+===== 09:58:28 entrenar v9 con data/processed/patches_metadata_v9.csv
+===== 10:27:20 evaluar v9
+===== 10:28:14 entrenar v9ctl con data/processed/patches_metadata_v4.csv
+===== 10:54:50 evaluar v9ctl
+== Madre de Dios, top100 (102 parches, 11 si) ==
+v7c: pooled 0.751 | rank-por-zona 0.769 | {'tambopata': 0.765, 'tahuamanu': 0.774}
+v9: pooled 0.640 | rank-por-zona 0.729 | {'tambopata': 0.777, 'tahuamanu': 0.688} | vs v7c dAUC=-0.113 [-0.232; -0.008] P(>=ref)=0.02
+v9ctl: pooled 0.683 | rank-por-zona 0.708 | {'tambopata': 0.758, 'tahuamanu': 0.667} | vs v7c dAUC=-0.066 [-0.196; +0.021] P(>=ref)=0.11
+
+== DETER test2026, top100 ==
+v7c: AUC 0.864
+v9: AUC 0.812 | vs v7c dAUC=-0.053 [-0.090; -0.017] P(>=ref)=0.00
+v9ctl: AUC 0.862 | vs v7c dAUC=-0.003 [-0.030; +0.024] P(>=ref)=0.42
+===== fin 10:55:55

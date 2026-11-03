@@ -28,6 +28,7 @@ from scipy import ndimage as ndi
 from scipy.stats import spearmanr
 from sklearn.metrics import average_precision_score, roc_auc_score
 
+from src.dataset import read_image
 from src.evaluate import get_device, load_config, load_fold_checkpoints
 
 
@@ -83,8 +84,7 @@ def main():
     rows, polys = [], []
     agg = {k: [0, 0] for k in ("cs", "cs_other", "other", "clean_forest")}  # [detectados, total]
     for r in meta.itertuples():
-        with rasterio.open(data / "images" / f"{r.patch_id}.tif") as s:
-            img = s.read().astype(np.float32)
+        img = read_image(str(data / "images" / f"{r.patch_id}.tif"), len(models[0]["norm_stats"]["mean"]))
         with rasterio.open(data / "masks" / f"{r.patch_id}.tif") as s:
             m = s.read()
         p = predict_ensemble(models, img, dev, a.tta)

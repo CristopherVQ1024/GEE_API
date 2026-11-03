@@ -1,0 +1,12 @@
+##### degradacion
+Recall de polígonos DETER: 0/22 = 0.00 (IC95 0.00–0.15)
+Área DETER cubierta: 0.0/15.3 ha
+    modelo: recall 0/22 = 0.00 (IC95 0.00–0.15); área marcada sobre alerta 0.00 (15.1 ha)
+     dNDFI: recall 3/22 = 0.14 (IC95 0.05–0.33); área marcada sobre alerta 0.02 (15.1 ha)
+ dNDFI_3x3: recall 3/22 = 0.14 (IC95 0.05–0.33); área marcada sobre alerta 0.01 (15.1 ha)
+##### deforestacion
+Recall de polígonos DETER: 5/81 = 0.06 (IC95 0.03–0.14)
+Área DETER cubierta: 2.5/129.7 ha
+    modelo: recall 5/81 = 0.06 (IC95 0.03–0.14); área marcada sobre alerta 0.07 (15.1 ha)
+     dNDFI: recall 15/81 = 0.19 (IC95 0.12–0.28); área marcada sobre alerta 0.09 (15.1 ha)
+ dNDFI_3x3: recall 11/81 = 0.14 (IC95 0.08–0.23); área marcada sobre alerta 0.24 (15.1 ha)

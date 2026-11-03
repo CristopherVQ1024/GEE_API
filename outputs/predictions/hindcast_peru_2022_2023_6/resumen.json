@@ -1,0 +1,118 @@
+{
+ "nombre": "hindcast_peru_2022_2023_6",
+ "centro": [
+  -72.0787,
+  -11.7696
+ ],
+ "lado_km": 5.12,
+ "anios": [
+  2022,
+  2023
+ ],
+ "escenas": [
+  39,
+  41
+ ],
+ "validos": 0.999,
+ "modelo": "outputs/v7c/checkpoints",
+ "umbral": 0.5,
+ "tta": false,
+ "n_detecciones": 1,
+ "n_baja_confianza": 5,
+ "area_detectada_ha": 0.05,
+ "cuadros_no_evaluables": 0,
+ "cuadros": [
+  {
+   "fila": 0,
+   "col": 0,
+   "ruido_dNDFI": 0.0309,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.344,
+   "frac_detectada": 0.0002
+  },
+  {
+   "fila": 0,
+   "col": 1,
+   "ruido_dNDFI": 0.0294,
+   "calidad": "ok",
+   "valido": 0.997,
+   "puntaje_top100": 0.394,
+   "frac_detectada": 0.0003
+  },
+  {
+   "fila": 1,
+   "col": 0,
+   "ruido_dNDFI": 0.0321,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.22,
+   "frac_detectada": 0.0001
+  },
+  {
+   "fila": 1,
+   "col": 1,
+   "ruido_dNDFI": 0.0352,
+   "calidad": "ok",
+   "valido": 0.998,
+   "puntaje_top100": 0.256,
+   "frac_detectada": 0.0003
+  }
+ ],
+ "detecciones": [
+  {
+   "id": 1,
+   "area_ha": 0.06,
+   "prob_media": 0.595,
+   "confianza": "baja",
+   "lon": -72.075681,
+   "lat": -11.768906,
+   "calidad": "ok"
+  },
+  {
+   "id": 2,
+   "area_ha": 0.06,
+   "prob_media": 0.583,
+   "confianza": "baja",
+   "lon": -72.081658,
+   "lat": -11.758535,
+   "calidad": "ok"
+  },
+  {
+   "id": 3,
+   "area_ha": 0.06,
+   "prob_media": 0.572,
+   "confianza": "baja",
+   "lon": -72.069226,
+   "lat": -11.781169,
+   "calidad": "ok"
+  },
+  {
+   "id": 4,
+   "area_ha": 0.05,
+   "prob_media": 0.676,
+   "confianza": "media",
+   "lon": -72.066567,
+   "lat": -11.772561,
+   "calidad": "ok"
+  },
+  {
+   "id": 5,
+   "area_ha": 0.05,
+   "prob_media": 0.585,
+   "confianza": "baja",
+   "lon": -72.074664,
+   "lat": -11.778426,
+   "calidad": "ok"
+  },
+  {
+   "id": 6,
+   "area_ha": 0.05,
+   "prob_media": 0.562,
+   "confianza": "baja",
+   "lon": -72.099003,
+   "lat": -11.747963,
+   "calidad": "ok"
+  }
+ ]
+}

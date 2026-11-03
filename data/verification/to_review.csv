@@ -1,0 +1,51 @@
+zona,id,area_ha,prob_media,confianza,lon,lat,calidad,enlace_google_earth,veredicto,notas
+control_tahuamanu,47,0.05,0.751,alta,-69.807993,-10.986587,ok,"https://earth.google.com/web/@-10.986587,-69.807993,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,32,0.11,0.738,media,-69.806516,-10.981708,ok,"https://earth.google.com/web/@-10.981708,-69.806516,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,39,0.09,0.702,media,-69.809371,-10.988483,ok,"https://earth.google.com/web/@-10.988483,-69.809371,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,36,0.1,0.739,media,-69.810369,-10.985134,ok,"https://earth.google.com/web/@-10.985134,-69.810369,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+zona_m69p89_m12p82,8,0.39,0.766,alta,-69.895017,-12.819831,ok,"https://earth.google.com/web/@-12.819831,-69.895017,300a,600d,35y,0h,0t,0r",chacra,mosaico de chacras rectangulares
+prueba_tambopata,2,0.21,0.742,media,-69.355579,-12.736157,ok,"https://earth.google.com/web/@-12.736157,-69.355579,300a,600d,35y,0h,0t,0r",chacra,borde de chacra
+huepetuhe_mineria,19,0.05,0.61,media,-70.509319,-12.999585,ok,"https://earth.google.com/web/@-12.999585,-70.509319,300a,600d,35y,0h,0t,0r",otro,mineria
+control_tahuamanu,37,0.09,0.741,media,-69.817784,-10.985747,ok,"https://earth.google.com/web/@-10.985747,-69.817784,300a,600d,35y,0h,0t,0r",tala,sobre camino de extraccion que ya existia en 2024
+control_tahuamanu,21,0.18,0.739,media,-69.802462,-10.988727,ok,"https://earth.google.com/web/@-10.988727,-69.802462,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+huepetuhe_mineria,7,0.15,0.82,alta,-70.526073,-12.988143,baja,"https://earth.google.com/web/@-12.988143,-70.526073,300a,600d,35y,0h,0t,0r",otro,borde urbano y minero
+zona_m69p89_m12p82,16,0.13,0.828,alta,-69.882796,-12.842703,ok,"https://earth.google.com/web/@-12.842703,-69.882796,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+control_tahuamanu,20,0.17,0.787,alta,-69.812284,-10.982552,ok,"https://earth.google.com/web/@-10.982552,-69.812284,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+huepetuhe_mineria,18,0.05,0.665,media,-70.539817,-12.982096,baja,"https://earth.google.com/web/@-12.982096,-70.539817,300a,600d,35y,0h,0t,0r",no_visible,2024 nublado en GEE
+control_tahuamanu,5,0.42,0.856,alta,-69.814266,-10.987791,ok,"https://earth.google.com/web/@-10.987791,-69.814266,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,42,0.07,0.78,alta,-69.812085,-10.97681,ok,"https://earth.google.com/web/@-10.976810,-69.812085,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,11,0.26,0.845,alta,-69.814569,-10.981414,ok,"https://earth.google.com/web/@-10.981414,-69.814569,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+huepetuhe_mineria,20,0.05,0.609,media,-70.533161,-12.98652,baja,"https://earth.google.com/web/@-12.986520,-70.533161,300a,600d,35y,0h,0t,0r",otro,borde minero
+control_tahuamanu,45,0.06,0.74,media,-69.820237,-10.979094,ok,"https://earth.google.com/web/@-10.979094,-69.820237,300a,600d,35y,0h,0t,0r",otro,quebrada o camino preexistente
+huepetuhe_mineria,17,0.07,0.614,media,-70.514506,-12.996121,ok,"https://earth.google.com/web/@-12.996121,-70.514506,300a,600d,35y,0h,0t,0r",otro,mineria
+huepetuhe_mineria,13,0.09,0.854,alta,-70.510485,-12.994201,ok,"https://earth.google.com/web/@-12.994201,-70.510485,300a,600d,35y,0h,0t,0r",no_visible,2024 nublado en GEE
+control_tahuamanu,13,0.24,0.818,alta,-69.808505,-10.989841,ok,"https://earth.google.com/web/@-10.989841,-69.808505,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+zona_m69p89_m12p82,23,0.1,0.756,alta,-69.898755,-12.821446,ok,"https://earth.google.com/web/@-12.821446,-69.898755,300a,600d,35y,0h,0t,0r",chacra,claros rectangulares nuevos
+control_tahuamanu,46,0.05,0.795,alta,-69.801149,-10.977246,ok,"https://earth.google.com/web/@-10.977246,-69.801149,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,33,0.11,0.726,media,-69.802909,-10.985064,ok,"https://earth.google.com/web/@-10.985064,-69.802909,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+huepetuhe_mineria,8,0.16,0.697,media,-70.506205,-12.972304,baja,"https://earth.google.com/web/@-12.972304,-70.506205,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,41,0.07,0.842,alta,-69.815868,-10.987968,ok,"https://earth.google.com/web/@-10.987968,-69.815868,300a,600d,35y,0h,0t,0r",otro,junto a quebrada preexistente
+zona_m69p89_m12p82,33,0.05,0.644,media,-69.890242,-12.824368,ok,"https://earth.google.com/web/@-12.824368,-69.890242,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+control_tahuamanu,18,0.19,0.748,media,-69.806779,-10.994413,ok,"https://earth.google.com/web/@-10.994413,-69.806779,300a,600d,35y,0h,0t,0r",tala,ESTRICTO trocha de arrastre nueva
+zona_m69p89_m12p82,18,0.15,0.613,media,-69.902774,-12.824551,ok,"https://earth.google.com/web/@-12.824551,-69.902774,300a,600d,35y,0h,0t,0r",chacra,extension de chacra
+control_tahuamanu,38,0.08,0.809,alta,-69.802098,-10.989451,ok,"https://earth.google.com/web/@-10.989451,-69.802098,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,48,0.05,0.647,media,-69.81446,-10.99186,ok,"https://earth.google.com/web/@-10.991860,-69.814460,300a,600d,35y,0h,0t,0r",otro,camino preexistente
+control_tahuamanu,44,0.06,0.85,alta,-69.805093,-10.980265,ok,"https://earth.google.com/web/@-10.980265,-69.805093,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+huepetuhe_mineria,5,0.18,0.732,media,-70.506424,-12.970404,baja,"https://earth.google.com/web/@-12.970404,-70.506424,300a,600d,35y,0h,0t,0r",tala,ESTRICTO patio sobre camino de extraccion
+control_tahuamanu,1,28.04,0.848,alta,-69.808442,-10.983511,ok,"https://earth.google.com/web/@-10.983511,-69.808442,300a,600d,35y,0h,0t,0r",tala,ESTRICTO red de caminos de extraccion nueva
+zona_m69p89_m12p82,11,0.16,0.863,alta,-69.8912,-12.808677,ok,"https://earth.google.com/web/@-12.808677,-69.891200,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+control_tahuamanu,27,0.14,0.758,alta,-69.813181,-10.975812,ok,"https://earth.google.com/web/@-10.975812,-69.813181,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+manu_intacto,4,0.12,0.601,media,-71.701575,-11.908788,ok,"https://earth.google.com/web/@-11.908788,-71.701575,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+control_tahuamanu,22,0.17,0.723,media,-69.804584,-10.995097,ok,"https://earth.google.com/web/@-10.995097,-69.804584,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+huepetuhe_mineria,15,0.07,0.85,alta,-70.511698,-12.99668,ok,"https://earth.google.com/web/@-12.996680,-70.511698,300a,600d,35y,0h,0t,0r",otro,sin cambio visible en zona minera
+zona_m69p89_m12p82,3,0.72,0.699,media,-69.880209,-12.81414,ok,"https://earth.google.com/web/@-12.814140,-69.880209,300a,600d,35y,0h,0t,0r",chacra,claros nuevos
+prueba_tambopata,1,0.81,0.915,alta,-69.369242,-12.772807,ok,"https://earth.google.com/web/@-12.772807,-69.369242,300a,600d,35y,0h,0t,0r",chacra,ampliacion de claro
+control_tahuamanu,6,0.37,0.861,alta,-69.811721,-10.994309,ok,"https://earth.google.com/web/@-10.994309,-69.811721,300a,600d,35y,0h,0t,0r",otro,junto a quebrada preexistente
+zona_m69p89_m12p82,1,1.0,0.763,alta,-69.894573,-12.82458,ok,"https://earth.google.com/web/@-12.824580,-69.894573,300a,600d,35y,0h,0t,0r",chacra,mosaico de chacras
+control_tahuamanu,34,0.11,0.723,media,-69.805639,-10.995817,ok,"https://earth.google.com/web/@-10.995817,-69.805639,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+control_tahuamanu,10,0.31,0.759,alta,-69.810992,-10.978531,ok,"https://earth.google.com/web/@-10.978531,-69.810992,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"
+zona_m69p89_m12p82,20,0.1,0.885,alta,-69.872505,-12.837855,ok,"https://earth.google.com/web/@-12.837855,-69.872505,300a,600d,35y,0h,0t,0r",chacra,borde de chacra
+zona_m69p89_m12p82,15,0.18,0.609,media,-69.892227,-12.812426,ok,"https://earth.google.com/web/@-12.812426,-69.892227,300a,600d,35y,0h,0t,0r",chacra,mosaico de chacras
+zona_m69p89_m12p82,17,0.12,0.775,alta,-69.900086,-12.833015,ok,"https://earth.google.com/web/@-12.833015,-69.900086,300a,600d,35y,0h,0t,0r",chacra,chacras junto a carretera
+zona_m69p89_m12p82,32,0.06,0.664,media,-69.895177,-12.826069,ok,"https://earth.google.com/web/@-12.826069,-69.895177,300a,600d,35y,0h,0t,0r",chacra,mosaico de chacras
+control_tahuamanu,25,0.15,0.736,media,-69.804225,-10.997539,ok,"https://earth.google.com/web/@-10.997539,-69.804225,300a,600d,35y,0h,0t,0r",tala,"dentro de red nueva de caminos y patios de extraccion, claro no evidente a 10 m"

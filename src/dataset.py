@@ -35,9 +35,22 @@ BAND_NAMES = [
 ]
 
 
+S1_BANDS = ["VV_t1", "VH_t1", "dVV", "dVH", "VH_p10_anom"]
+
+
 def _read_raster(path: str) -> np.ndarray:
     with rasterio.open(path) as src:
         return src.read().astype(np.float32)
+
+
+def read_image(path: str, n_channels: Optional[int] = None) -> np.ndarray:
+    """Parche óptico y, si el modelo pide más canales, las bandas Sentinel-1 de `<carpeta>_s1/`."""
+    img = _read_raster(path)
+    if n_channels and n_channels > img.shape[0]:
+        p = Path(path)
+        s1 = _read_raster(str(p.parent.parent / f"{p.parent.name}_s1" / p.name))
+        img = np.concatenate([img, s1[: n_channels - img.shape[0]]])
+    return img
 
 
 class SelectiveLoggingDataset(Dataset):
@@ -60,18 +73,20 @@ class SelectiveLoggingDataset(Dataset):
         mask_paths: list[str],
         transform: Optional[Callable] = None,
         normalize_stats: Optional[dict] = None,
+        n_channels: Optional[int] = None,
     ):
         assert len(image_paths) == len(mask_paths), "image_paths y mask_paths deben tener la misma longitud"
         self.image_paths = image_paths
         self.mask_paths = mask_paths
         self.transform = transform
         self.normalize_stats = normalize_stats
+        self.n_channels = n_channels
 
     def __len__(self) -> int:
         return len(self.image_paths)
 
     def __getitem__(self, idx: int):
-        img = _read_raster(self.image_paths[idx])          # (C, H, W)
+        img = read_image(self.image_paths[idx], self.n_channels)  # (C, H, W)
         mask = _read_raster(self.mask_paths[idx])           # (1, H, W) o (H, W)
 
         if mask.ndim == 2:
@@ -110,7 +125,7 @@ def build_paths_from_ids(patch_ids: list[str], images_dir: str, masks_dir: str,
     return image_paths, mask_paths
 
 
-def compute_normalization_stats(image_paths: list[str]) -> dict:
+def compute_normalization_stats(image_paths: list[str], n_channels: Optional[int] = None) -> dict:
     """
     Calcula media/desviación estándar por banda sobre un conjunto de
     parches (usa SOLO parches de entrenamiento, nunca de validación/test,
@@ -118,7 +133,7 @@ def compute_normalization_stats(image_paths: list[str]) -> dict:
     """
     sums, sq_sums, count = None, None, 0
     for p in image_paths:
-        img = _read_raster(p)  # (C, H, W)
+        img = read_image(p, n_channels)  # (C, H, W)
         c = img.shape[0]
         if sums is None:
             sums = np.zeros(c, dtype=np.float64)

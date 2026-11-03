@@ -170,6 +170,7 @@ def train_one_fold(cfg: dict, metadata: pd.DataFrame, val_fold: int, device: tor
                 "norm_stats": norm_stats,
                 "val_metrics": val_metrics,
                 "epoch": epoch,
+                "in_channels": model_cfg["in_channels"],
             }, best_ckpt_path)
         else:
             epochs_without_improvement += 1
@@ -181,9 +182,10 @@ def train_one_fold(cfg: dict, metadata: pd.DataFrame, val_fold: int, device: tor
     return {"fold": val_fold, "checkpoint": str(best_ckpt_path), **best_ckpt["val_metrics"]}
 
 
-def load_to_device(img_paths: list[str], mask_paths: list[str], norm_stats: dict, device: torch.device):
+def load_to_device(img_paths: list[str], mask_paths: list[str], norm_stats: dict, device: torch.device,
+                   n_channels: int | None = None):
     """Carga los parches ya normalizados a la GPU: imágenes en fp16 y máscaras en uint8 (0/1/255)."""
-    ds = SelectiveLoggingDataset(img_paths, mask_paths, normalize_stats=norm_stats)
+    ds = SelectiveLoggingDataset(img_paths, mask_paths, normalize_stats=norm_stats, n_channels=n_channels)
     x0, _ = ds[0]
     imgs = torch.empty((len(ds), *x0.shape), dtype=torch.float16, device=device)
     masks = torch.empty((len(ds), 1, *x0.shape[1:]), dtype=torch.uint8, device=device)
@@ -219,21 +221,30 @@ def train_one_fold_balanced(cfg: dict, metadata: pd.DataFrame, val_fold: int, de
     train_df = cv_pool[fold_str != str(val_fold)].reset_index(drop=True)
     val_df = cv_pool[fold_str == str(val_fold)].reset_index(drop=True)
 
+    n_ch = cfg["model"]["in_channels"]
     init = cfg["model"]["training"].get("init_ckpt")
     if init:
         # afinado desde un modelo previo del mismo fold, con su misma normalización
         init = torch.load(Path(init) / f"unet_fold{val_fold}_best.pt", map_location=device, weights_only=False)
-        norm_stats = init["norm_stats"]
+        norm_stats = {k: list(v) for k, v in init["norm_stats"].items()}
+        n_old = len(norm_stats["mean"])
+        if n_old < n_ch:
+            extra = compute_normalization_stats(train_df["image_path"].tolist(), n_ch)
+            for k in ("mean", "std"):
+                norm_stats[k] += extra[k][n_old:]
     else:
-        norm_stats = compute_normalization_stats(train_df["image_path"].tolist())
-    train_x, train_y = load_to_device(train_df["image_path"].tolist(), train_df["mask_path"].tolist(), norm_stats, device)
-    is_mdd = torch.tensor((train_df["source"] == "mdd").to_numpy(), device=device)
+        norm_stats = compute_normalization_stats(train_df["image_path"].tolist(), n_ch)
+    train_x, train_y = load_to_device(train_df["image_path"].tolist(), train_df["mask_path"].tolist(), norm_stats, device, n_ch)
+    is_mdd = torch.tensor(train_df["source"].str.startswith("mdd").to_numpy(), device=device)
     n_mdd = int(is_mdd.sum())
     weights = torch.where(is_mdd, mdd_frac / n_mdd, (1 - mdd_frac) / (len(train_df) - n_mdd)).double()
 
     val_sets = {}
-    for name, part in (("mdd", val_df[val_df["source"] == "mdd"]), ("deter", val_df[val_df["source"] != "mdd"])):
-        val_sets[name] = load_to_device(part["image_path"].tolist(), part["mask_path"].tolist(), norm_stats, device)
+    parts = (("mdd", val_df[val_df["source"] == "mdd"]), ("deter", val_df[~val_df["source"].str.startswith("mdd")]),
+             ("neg", val_df[val_df["source"] == "mddneg"]))
+    for name, part in parts:
+        if len(part):
+            val_sets[name] = load_to_device(part["image_path"].tolist(), part["mask_path"].tolist(), norm_stats, device, n_ch)
     print(f"[fold {val_fold}] train {len(train_df)} ({n_mdd} MDD) | val MDD {len(val_sets['mdd'][0])} "
           f"DETER {len(val_sets['deter'][0])} | VRAM {torch.cuda.memory_allocated() / 2**30:.2f} GB")
 
@@ -246,7 +257,12 @@ def train_one_fold_balanced(cfg: dict, metadata: pd.DataFrame, val_fold: int, de
         classes=model_cfg["classes"],
     ).to(device)
     if init:
-        model.load_state_dict(init["model_state_dict"])
+        sd = init["model_state_dict"]
+        w = sd["encoder.conv1.weight"]
+        if w.shape[1] < n_ch:
+            # canales nuevos con peso cero para arrancar igual que el modelo previo
+            sd["encoder.conv1.weight"] = torch.cat([w, torch.zeros(w.shape[0], n_ch - w.shape[1], *w.shape[2:], device=w.device)], 1)
+        model.load_state_dict(sd)
 
     pos_weight = model_cfg["loss"].get("pos_weight")
     loss_fn = BCEDiceLoss(
@@ -312,7 +328,8 @@ def train_one_fold_balanced(cfg: dict, metadata: pd.DataFrame, val_fold: int, de
             f"train_loss={train_loss:.4f} val_loss={val_loss:.4f} "
             f"MDD loss={per_source['mdd']['loss']:.4f} IoU={per_source['mdd']['iou']:.4f} | "
             f"DETER loss={per_source['deter']['loss']:.4f} IoU={per_source['deter']['iou']:.4f} "
-            f"({time.time() - t0:.0f} s)",
+            + (f"| NEG loss={per_source['neg']['loss']:.4f} " if "neg" in per_source else "")
+            + f"({time.time() - t0:.0f} s)",
             flush=True,
         )
 
@@ -324,6 +341,7 @@ def train_one_fold_balanced(cfg: dict, metadata: pd.DataFrame, val_fold: int, de
                 "norm_stats": norm_stats,
                 "val_metrics": val_metrics,
                 "epoch": epoch,
+                "in_channels": n_ch,
             }, best_ckpt_path)
         else:
             epochs_without_improvement += 1
@@ -406,6 +424,7 @@ if __name__ == "__main__":
                          help="Carpeta con unet_fold<N>_best.pt para afinar desde ese modelo (requiere --mdd_frac)")
     parser.add_argument("--lr", type=float, default=None, help="Sobrescribe model.optimizer.lr")
     parser.add_argument("--folds", type=str, default=None, help="Solo estos folds, ej. 0 o 0,2")
+    parser.add_argument("--in_channels", type=int, default=None, help="20 = 15 ópticas + 5 Sentinel-1")
     args = parser.parse_args()
 
     cfg = load_config()
@@ -421,6 +440,8 @@ if __name__ == "__main__":
     cfg["model"]["training"]["init_ckpt"] = args.init_ckpt
     if args.lr:
         cfg["model"]["optimizer"]["lr"] = args.lr
+    if args.in_channels:
+        cfg["model"]["in_channels"] = args.in_channels
     if args.tag:
         cfg["paths"]["checkpoints"] = f"outputs/{args.tag}/checkpoints"
         cfg["paths"]["metrics"] = f"outputs/{args.tag}/metrics"

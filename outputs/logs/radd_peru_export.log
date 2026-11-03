@@ -1,0 +1,17 @@
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/ee/deprecation.py:215: DeprecationWarning: 
+
+Attention required for FAO/GAUL/2015/level1! You are using a deprecated asset.
+To make sure your code keeps working, please update it.
+This dataset has been superseded by FAO/GAUL/2025/level1
+
+Learn more: https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level1
+
+  warnings.warn(warning, category=DeprecationWarning)
+28 cuadros candidatos; elegidos 6
+python -m src.predict_area --lon -70.6501 --lat -12.9983 --size_km 5 --years 2022 2023 --name hindcast_peru_2022_2023_1
+python -m src.predict_area --lon -69.0908 --lat -11.8338 --size_km 5 --years 2022 2023 --name hindcast_peru_2022_2023_2
+python -m src.predict_area --lon -69.1727 --lat -11.7540 --size_km 5 --years 2022 2023 --name hindcast_peru_2022_2023_3
+python -m src.predict_area --lon -71.1519 --lat -12.5078 --size_km 5 --years 2022 2023 --name hindcast_peru_2022_2023_4
+python -m src.predict_area --lon -69.6224 --lat -12.7589 --size_km 5 --years 2022 2023 --name hindcast_peru_2022_2023_5
+python -m src.predict_area --lon -72.0787 --lat -11.7696 --size_km 5 --years 2022 2023 --name hindcast_peru_2022_2023_6
+164 polígonos RADD guardados en data/ref/radd_peru_ref_2022_2023.geojson

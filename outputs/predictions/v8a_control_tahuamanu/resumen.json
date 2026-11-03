@@ -1,0 +1,487 @@
+{
+ "nombre": "v8a_control_tahuamanu",
+ "centro": [
+  -69.811819,
+  -10.98687
+ ],
+ "lado_km": 2.56,
+ "anios": [
+  2024,
+  2025
+ ],
+ "escenas": [
+  20,
+  30
+ ],
+ "validos": 1.0,
+ "modelo": "outputs/v8a/checkpoints",
+ "umbral": 0.5,
+ "tta": false,
+ "n_detecciones": 50,
+ "n_baja_confianza": 0,
+ "area_detectada_ha": 37.84,
+ "cuadros_no_evaluables": 0,
+ "cuadros": [
+  {
+   "fila": 0,
+   "col": 0,
+   "ruido_dNDFI": 0.0345,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 1.0,
+   "frac_detectada": 0.0585
+  }
+ ],
+ "detecciones": [
+  {
+   "id": 1,
+   "area_ha": 25.86,
+   "prob_media": 0.856,
+   "confianza": "alta",
+   "lon": -69.808442,
+   "lat": -10.98351,
+   "calidad": "ok"
+  },
+  {
+   "id": 2,
+   "area_ha": 3.05,
+   "prob_media": 0.852,
+   "confianza": "alta",
+   "lon": -69.811257,
+   "lat": -10.991869,
+   "calidad": "ok"
+  },
+  {
+   "id": 3,
+   "area_ha": 1.43,
+   "prob_media": 0.802,
+   "confianza": "alta",
+   "lon": -69.809992,
+   "lat": -10.997795,
+   "calidad": "ok"
+  },
+  {
+   "id": 4,
+   "area_ha": 0.49,
+   "prob_media": 0.873,
+   "confianza": "alta",
+   "lon": -69.801997,
+   "lat": -10.986287,
+   "calidad": "ok"
+  },
+  {
+   "id": 5,
+   "area_ha": 0.44,
+   "prob_media": 0.923,
+   "confianza": "alta",
+   "lon": -69.816568,
+   "lat": -10.976029,
+   "calidad": "ok"
+  },
+  {
+   "id": 6,
+   "area_ha": 0.36,
+   "prob_media": 0.843,
+   "confianza": "alta",
+   "lon": -69.814266,
+   "lat": -10.987882,
+   "calidad": "ok"
+  },
+  {
+   "id": 7,
+   "area_ha": 0.31,
+   "prob_media": 0.864,
+   "confianza": "alta",
+   "lon": -69.811675,
+   "lat": -10.994218,
+   "calidad": "ok"
+  },
+  {
+   "id": 8,
+   "area_ha": 0.3,
+   "prob_media": 0.856,
+   "confianza": "alta",
+   "lon": -69.810947,
+   "lat": -10.995622,
+   "calidad": "ok"
+  },
+  {
+   "id": 9,
+   "area_ha": 0.29,
+   "prob_media": 0.858,
+   "confianza": "alta",
+   "lon": -69.816081,
+   "lat": -10.982315,
+   "calidad": "ok"
+  },
+  {
+   "id": 10,
+   "area_ha": 0.28,
+   "prob_media": 0.826,
+   "confianza": "alta",
+   "lon": -69.807453,
+   "lat": -10.989844,
+   "calidad": "ok"
+  },
+  {
+   "id": 11,
+   "area_ha": 0.28,
+   "prob_media": 0.788,
+   "confianza": "alta",
+   "lon": -69.810119,
+   "lat": -10.977267,
+   "calidad": "ok"
+  },
+  {
+   "id": 12,
+   "area_ha": 0.26,
+   "prob_media": 0.829,
+   "confianza": "alta",
+   "lon": -69.815077,
+   "lat": -10.983178,
+   "calidad": "ok"
+  },
+  {
+   "id": 13,
+   "area_ha": 0.24,
+   "prob_media": 0.842,
+   "confianza": "alta",
+   "lon": -69.814569,
+   "lat": -10.981414,
+   "calidad": "ok"
+  },
+  {
+   "id": 14,
+   "area_ha": 0.22,
+   "prob_media": 0.872,
+   "confianza": "alta",
+   "lon": -69.800787,
+   "lat": -10.995695,
+   "calidad": "ok"
+  },
+  {
+   "id": 15,
+   "area_ha": 0.21,
+   "prob_media": 0.839,
+   "confianza": "alta",
+   "lon": -69.810129,
+   "lat": -10.989611,
+   "calidad": "ok"
+  },
+  {
+   "id": 16,
+   "area_ha": 0.2,
+   "prob_media": 0.873,
+   "confianza": "alta",
+   "lon": -69.805868,
+   "lat": -10.978997,
+   "calidad": "ok"
+  },
+  {
+   "id": 17,
+   "area_ha": 0.19,
+   "prob_media": 0.785,
+   "confianza": "alta",
+   "lon": -69.802462,
+   "lat": -10.988727,
+   "calidad": "ok"
+  },
+  {
+   "id": 18,
+   "area_ha": 0.18,
+   "prob_media": 0.809,
+   "confianza": "alta",
+   "lon": -69.806779,
+   "lat": -10.994412,
+   "calidad": "ok"
+  },
+  {
+   "id": 19,
+   "area_ha": 0.18,
+   "prob_media": 0.759,
+   "confianza": "alta",
+   "lon": -69.804539,
+   "lat": -10.995187,
+   "calidad": "ok"
+  },
+  {
+   "id": 20,
+   "area_ha": 0.18,
+   "prob_media": 0.745,
+   "confianza": "media",
+   "lon": -69.811802,
+   "lat": -10.99033,
+   "calidad": "ok"
+  },
+  {
+   "id": 21,
+   "area_ha": 0.16,
+   "prob_media": 0.829,
+   "confianza": "alta",
+   "lon": -69.810675,
+   "lat": -10.979752,
+   "calidad": "ok"
+  },
+  {
+   "id": 22,
+   "area_ha": 0.14,
+   "prob_media": 0.928,
+   "confianza": "alta",
+   "lon": -69.801252,
+   "lat": -10.981225,
+   "calidad": "ok"
+  },
+  {
+   "id": 23,
+   "area_ha": 0.16,
+   "prob_media": 0.802,
+   "confianza": "alta",
+   "lon": -69.812284,
+   "lat": -10.982507,
+   "calidad": "ok"
+  },
+  {
+   "id": 24,
+   "area_ha": 0.16,
+   "prob_media": 0.793,
+   "confianza": "alta",
+   "lon": -69.812276,
+   "lat": -10.979522,
+   "calidad": "ok"
+  },
+  {
+   "id": 25,
+   "area_ha": 0.16,
+   "prob_media": 0.755,
+   "confianza": "alta",
+   "lon": -69.813181,
+   "lat": -10.975767,
+   "calidad": "ok"
+  },
+  {
+   "id": 26,
+   "area_ha": 0.13,
+   "prob_media": 0.861,
+   "confianza": "alta",
+   "lon": -69.804132,
+   "lat": -10.980132,
+   "calidad": "ok"
+  },
+  {
+   "id": 27,
+   "area_ha": 0.14,
+   "prob_media": 0.782,
+   "confianza": "alta",
+   "lon": -69.804225,
+   "lat": -10.997539,
+   "calidad": "ok"
+  },
+  {
+   "id": 28,
+   "area_ha": 0.14,
+   "prob_media": 0.775,
+   "confianza": "alta",
+   "lon": -69.817674,
+   "lat": -10.979146,
+   "calidad": "ok"
+  },
+  {
+   "id": 29,
+   "area_ha": 0.12,
+   "prob_media": 0.773,
+   "confianza": "alta",
+   "lon": -69.805639,
+   "lat": -10.995817,
+   "calidad": "ok"
+  },
+  {
+   "id": 30,
+   "area_ha": 0.1,
+   "prob_media": 0.904,
+   "confianza": "alta",
+   "lon": -69.801888,
+   "lat": -10.97964,
+   "calidad": "ok"
+  },
+  {
+   "id": 31,
+   "area_ha": 0.1,
+   "prob_media": 0.786,
+   "confianza": "alta",
+   "lon": -69.812901,
+   "lat": -10.990508,
+   "calidad": "ok"
+  },
+  {
+   "id": 32,
+   "area_ha": 0.09,
+   "prob_media": 0.866,
+   "confianza": "alta",
+   "lon": -69.802891,
+   "lat": -10.978371,
+   "calidad": "ok"
+  },
+  {
+   "id": 33,
+   "area_ha": 0.09,
+   "prob_media": 0.863,
+   "confianza": "alta",
+   "lon": -69.813734,
+   "lat": -10.977347,
+   "calidad": "ok"
+  },
+  {
+   "id": 34,
+   "area_ha": 0.1,
+   "prob_media": 0.774,
+   "confianza": "alta",
+   "lon": -69.802955,
+   "lat": -10.985108,
+   "calidad": "ok"
+  },
+  {
+   "id": 35,
+   "area_ha": 0.1,
+   "prob_media": 0.714,
+   "confianza": "media",
+   "lon": -69.806515,
+   "lat": -10.981663,
+   "calidad": "ok"
+  },
+  {
+   "id": 36,
+   "area_ha": 0.08,
+   "prob_media": 0.87,
+   "confianza": "alta",
+   "lon": -69.802098,
+   "lat": -10.989451,
+   "calidad": "ok"
+  },
+  {
+   "id": 37,
+   "area_ha": 0.07,
+   "prob_media": 0.895,
+   "confianza": "alta",
+   "lon": -69.805542,
+   "lat": -10.993873,
+   "calidad": "ok"
+  },
+  {
+   "id": 38,
+   "area_ha": 0.08,
+   "prob_media": 0.749,
+   "confianza": "media",
+   "lon": -69.810414,
+   "lat": -10.985043,
+   "calidad": "ok"
+  },
+  {
+   "id": 39,
+   "area_ha": 0.08,
+   "prob_media": 0.745,
+   "confianza": "media",
+   "lon": -69.815462,
+   "lat": -10.990094,
+   "calidad": "ok"
+  },
+  {
+   "id": 40,
+   "area_ha": 0.07,
+   "prob_media": 0.835,
+   "confianza": "alta",
+   "lon": -69.805093,
+   "lat": -10.980265,
+   "calidad": "ok"
+  },
+  {
+   "id": 41,
+   "area_ha": 0.08,
+   "prob_media": 0.686,
+   "confianza": "media",
+   "lon": -69.809325,
+   "lat": -10.988483,
+   "calidad": "ok"
+  },
+  {
+   "id": 42,
+   "area_ha": 0.07,
+   "prob_media": 0.753,
+   "confianza": "alta",
+   "lon": -69.815868,
+   "lat": -10.987968,
+   "calidad": "ok"
+  },
+  {
+   "id": 43,
+   "area_ha": 0.07,
+   "prob_media": 0.742,
+   "confianza": "media",
+   "lon": -69.812085,
+   "lat": -10.97681,
+   "calidad": "ok"
+  },
+  {
+   "id": 44,
+   "area_ha": 0.06,
+   "prob_media": 0.814,
+   "confianza": "alta",
+   "lon": -69.801149,
+   "lat": -10.977291,
+   "calidad": "ok"
+  },
+  {
+   "id": 45,
+   "area_ha": 0.07,
+   "prob_media": 0.697,
+   "confianza": "media",
+   "lon": -69.812874,
+   "lat": -10.989332,
+   "calidad": "ok"
+  },
+  {
+   "id": 46,
+   "area_ha": 0.06,
+   "prob_media": 0.707,
+   "confianza": "media",
+   "lon": -69.817784,
+   "lat": -10.985747,
+   "calidad": "ok"
+  },
+  {
+   "id": 47,
+   "area_ha": 0.05,
+   "prob_media": 0.813,
+   "confianza": "alta",
+   "lon": -69.805917,
+   "lat": -10.980489,
+   "calidad": "ok"
+  },
+  {
+   "id": 48,
+   "area_ha": 0.06,
+   "prob_media": 0.666,
+   "confianza": "media",
+   "lon": -69.814547,
+   "lat": -10.990142,
+   "calidad": "ok"
+  },
+  {
+   "id": 49,
+   "area_ha": 0.05,
+   "prob_media": 0.763,
+   "confianza": "alta",
+   "lon": -69.807993,
+   "lat": -10.986587,
+   "calidad": "ok"
+  },
+  {
+   "id": 50,
+   "area_ha": 0.05,
+   "prob_media": 0.672,
+   "confianza": "media",
+   "lon": -69.820237,
+   "lat": -10.979049,
+   "calidad": "ok"
+  }
+ ]
+}

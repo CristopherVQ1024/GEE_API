@@ -1,0 +1,244 @@
+{
+ "nombre": "hindcast_peru_2022_2023_5",
+ "centro": [
+  -69.6224,
+  -12.7589
+ ],
+ "lado_km": 5.12,
+ "anios": [
+  2022,
+  2023
+ ],
+ "escenas": [
+  17,
+  22
+ ],
+ "validos": 1.0,
+ "modelo": "outputs/v7c/checkpoints",
+ "umbral": 0.5,
+ "tta": false,
+ "n_detecciones": 13,
+ "n_baja_confianza": 7,
+ "area_detectada_ha": 4.09,
+ "cuadros_no_evaluables": 0,
+ "cuadros": [
+  {
+   "fila": 0,
+   "col": 0,
+   "ruido_dNDFI": 0.0371,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.78,
+   "frac_detectada": 0.0045
+  },
+  {
+   "fila": 0,
+   "col": 1,
+   "ruido_dNDFI": 0.0349,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.515,
+   "frac_detectada": 0.0008
+  },
+  {
+   "fila": 1,
+   "col": 0,
+   "ruido_dNDFI": 0.0318,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.554,
+   "frac_detectada": 0.0012
+  },
+  {
+   "fila": 1,
+   "col": 1,
+   "ruido_dNDFI": 0.0369,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.708,
+   "frac_detectada": 0.0026
+  }
+ ],
+ "detecciones": [
+  {
+   "id": 1,
+   "area_ha": 1.28,
+   "prob_media": 0.726,
+   "confianza": "media",
+   "lon": -69.629907,
+   "lat": -12.738449,
+   "calidad": "ok"
+  },
+  {
+   "id": 2,
+   "area_ha": 0.74,
+   "prob_media": 0.67,
+   "confianza": "media",
+   "lon": -69.62498,
+   "lat": -12.739139,
+   "calidad": "ok"
+  },
+  {
+   "id": 3,
+   "area_ha": 0.5,
+   "prob_media": 0.684,
+   "confianza": "media",
+   "lon": -69.62811,
+   "lat": -12.738499,
+   "calidad": "ok"
+  },
+  {
+   "id": 4,
+   "area_ha": 0.58,
+   "prob_media": 0.583,
+   "confianza": "baja",
+   "lon": -69.645537,
+   "lat": -12.781454,
+   "calidad": "ok"
+  },
+  {
+   "id": 5,
+   "area_ha": 0.42,
+   "prob_media": 0.635,
+   "confianza": "media",
+   "lon": -69.62092,
+   "lat": -12.774052,
+   "calidad": "ok"
+  },
+  {
+   "id": 6,
+   "area_ha": 0.2,
+   "prob_media": 0.766,
+   "confianza": "alta",
+   "lon": -69.605735,
+   "lat": -12.781005,
+   "calidad": "ok"
+  },
+  {
+   "id": 7,
+   "area_ha": 0.21,
+   "prob_media": 0.671,
+   "confianza": "media",
+   "lon": -69.611812,
+   "lat": -12.760329,
+   "calidad": "ok"
+  },
+  {
+   "id": 8,
+   "area_ha": 0.22,
+   "prob_media": 0.605,
+   "confianza": "media",
+   "lon": -69.613661,
+   "lat": -12.781801,
+   "calidad": "ok"
+  },
+  {
+   "id": 9,
+   "area_ha": 0.18,
+   "prob_media": 0.597,
+   "confianza": "baja",
+   "lon": -69.621653,
+   "lat": -12.772514,
+   "calidad": "ok"
+  },
+  {
+   "id": 10,
+   "area_ha": 0.15,
+   "prob_media": 0.667,
+   "confianza": "media",
+   "lon": -69.623548,
+   "lat": -12.737379,
+   "calidad": "ok"
+  },
+  {
+   "id": 11,
+   "area_ha": 0.14,
+   "prob_media": 0.555,
+   "confianza": "baja",
+   "lon": -69.611339,
+   "lat": -12.735961,
+   "calidad": "ok"
+  },
+  {
+   "id": 12,
+   "area_ha": 0.13,
+   "prob_media": 0.582,
+   "confianza": "baja",
+   "lon": -69.600569,
+   "lat": -12.758682,
+   "calidad": "ok"
+  },
+  {
+   "id": 13,
+   "area_ha": 0.12,
+   "prob_media": 0.564,
+   "confianza": "baja",
+   "lon": -69.626419,
+   "lat": -12.76233,
+   "calidad": "ok"
+  },
+  {
+   "id": 14,
+   "area_ha": 0.08,
+   "prob_media": 0.836,
+   "confianza": "alta",
+   "lon": -69.611234,
+   "lat": -12.768921,
+   "calidad": "ok"
+  },
+  {
+   "id": 15,
+   "area_ha": 0.1,
+   "prob_media": 0.594,
+   "confianza": "baja",
+   "lon": -69.59896,
+   "lat": -12.759997,
+   "calidad": "ok"
+  },
+  {
+   "id": 16,
+   "area_ha": 0.09,
+   "prob_media": 0.62,
+   "confianza": "media",
+   "lon": -69.59905,
+   "lat": -12.758731,
+   "calidad": "ok"
+  },
+  {
+   "id": 17,
+   "area_ha": 0.08,
+   "prob_media": 0.697,
+   "confianza": "media",
+   "lon": -69.624236,
+   "lat": -12.736157,
+   "calidad": "ok"
+  },
+  {
+   "id": 18,
+   "area_ha": 0.07,
+   "prob_media": 0.61,
+   "confianza": "media",
+   "lon": -69.621521,
+   "lat": -12.737384,
+   "calidad": "ok"
+  },
+  {
+   "id": 19,
+   "area_ha": 0.06,
+   "prob_media": 0.595,
+   "confianza": "baja",
+   "lon": -69.625986,
+   "lat": -12.736153,
+   "calidad": "ok"
+  },
+  {
+   "id": 20,
+   "area_ha": 0.05,
+   "prob_media": 0.605,
+   "confianza": "media",
+   "lon": -69.60362,
+   "lat": -12.763016,
+   "calidad": "ok"
+  }
+ ]
+}

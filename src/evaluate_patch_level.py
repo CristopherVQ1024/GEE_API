@@ -21,6 +21,7 @@ import rasterio
 import torch
 from sklearn.metrics import average_precision_score, roc_auc_score
 
+from src.dataset import read_image
 from src.evaluate import get_device, load_config, load_fold_checkpoints
 
 LAB = Path("data/labeling")
@@ -34,7 +35,7 @@ def final_labels() -> pd.DataFrame:
 
 
 def predict(model_d, img_path, device):
-    img = rasterio.open(img_path).read().astype("float32")
+    img = read_image(img_path, len(model_d["norm_stats"]["mean"]))
     m = np.array(model_d["norm_stats"]["mean"], dtype="float32").reshape(-1, 1, 1)
     s = np.array(model_d["norm_stats"]["std"], dtype="float32").reshape(-1, 1, 1)
     x = np.nan_to_num((img - m) / np.clip(s, 1e-6, None), nan=0.0)

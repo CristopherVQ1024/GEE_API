@@ -1,0 +1,61 @@
+zona,id,area_ha,prob_media,confianza,lon,lat,calidad,enlace_google_earth,veredicto,notas
+hindcast_peru_2022_2023_1,1,0.55,0.906,alta,-70.663444,-13.019437,ok,"https://earth.google.com/web/@-13.019437,-70.663444,300a,600d,35y,0h,0t,0r",otro,paisaje minero
+hindcast_peru_2022_2023_4,10,0.21,0.791,alta,-71.168623,-12.490742,ok,"https://earth.google.com/web/@-12.490742,-71.168623,300a,600d,35y,0h,0t,0r",chacra,casas y chacras junto al rio
+hindcast_peru_2022_2023_4,17,0.11,0.669,media,-71.161487,-12.522972,ok,"https://earth.google.com/web/@-12.522972,-71.161487,300a,600d,35y,0h,0t,0r",chacra,borde de desbroce junto a camino
+hindcast_peru_2022_2023_5,16,0.09,0.62,media,-69.59905,-12.758731,ok,"https://earth.google.com/web/@-12.758731,-69.599050,300a,600d,35y,0h,0t,0r",rebrote,borde de claro 2022 que rebrota
+hindcast_peru_2022_2023_4,12,0.16,0.764,alta,-71.147277,-12.506413,ok,"https://earth.google.com/web/@-12.506413,-71.147277,300a,600d,35y,0h,0t,0r",tala,"apertura nueva sobre camino existente, posible patio; certeza baja"
+hindcast_peru_2022_2023_6,4,0.05,0.676,media,-72.066567,-11.772561,ok,"https://earth.google.com/web/@-11.772561,-72.066567,300a,600d,35y,0h,0t,0r",otro,"quebrada sinuosa, existia en 2022"
+hindcast_peru_2022_2023_3,6,0.25,0.612,media,-69.186943,-11.736379,ok,"https://earth.google.com/web/@-11.736379,-69.186943,300a,600d,35y,0h,0t,0r",chacra,borde de desbroce nuevo
+hindcast_peru_2022_2023_5,2,0.74,0.67,media,-69.62498,-12.739139,ok,"https://earth.google.com/web/@-12.739139,-69.624980,300a,600d,35y,0h,0t,0r",tala,"hilera de aperturas nuevas en bosque, mismo evento que 20 y 53"
+hindcast_peru_2022_2023_4,9,0.19,0.905,alta,-71.16748,-12.491565,ok,"https://earth.google.com/web/@-12.491565,-71.167480,300a,600d,35y,0h,0t,0r",chacra,casas y chacras junto al rio
+hindcast_peru_2022_2023_3,5,0.27,0.693,media,-69.155971,-11.739065,ok,"https://earth.google.com/web/@-11.739065,-69.155971,300a,600d,35y,0h,0t,0r",chacra,junto a chacra
+hindcast_peru_2022_2023_3,15,0.06,0.601,media,-69.17673,-11.768174,ok,"https://earth.google.com/web/@-11.768174,-69.176730,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_5,5,0.42,0.635,media,-69.62092,-12.774052,ok,"https://earth.google.com/web/@-12.774052,-69.620920,300a,600d,35y,0h,0t,0r",otro,sin apertura clara
+hindcast_peru_2022_2023_3,4,0.45,0.643,media,-69.181526,-11.733172,ok,"https://earth.google.com/web/@-11.733172,-69.181526,300a,600d,35y,0h,0t,0r",chacra,expansion de chacra
+hindcast_peru_2022_2023_5,6,0.2,0.766,alta,-69.605735,-12.781005,ok,"https://earth.google.com/web/@-12.781005,-69.605735,300a,600d,35y,0h,0t,0r",tala,apertura pequena nueva en bosque; certeza baja
+hindcast_peru_2022_2023_4,2,0.55,0.732,media,-71.171717,-12.497902,ok,"https://earth.google.com/web/@-12.497902,-71.171717,300a,600d,35y,0h,0t,0r",chacra,"claro compacto aislado con restos, roza"
+hindcast_peru_2022_2023_4,6,0.37,0.617,media,-71.170771,-12.500169,ok,"https://earth.google.com/web/@-12.500169,-71.170771,300a,600d,35y,0h,0t,0r",chacra,roza junto al rio
+hindcast_peru_2022_2023_1,3,0.32,0.761,alta,-70.673359,-12.999532,ok,"https://earth.google.com/web/@-12.999532,-70.673359,300a,600d,35y,0h,0t,0r",otro,camino minero nuevo
+hindcast_peru_2022_2023_4,3,0.41,0.793,alta,-71.164325,-12.499227,ok,"https://earth.google.com/web/@-12.499227,-71.164325,300a,600d,35y,0h,0t,0r",chacra,roza junto al rio
+hindcast_peru_2022_2023_5,20,0.05,0.605,media,-69.60362,-12.763016,ok,"https://earth.google.com/web/@-12.763016,-69.603620,300a,600d,35y,0h,0t,0r",rebrote,claro antiguo que rebrota
+hindcast_peru_2022_2023_4,14,0.11,0.962,alta,-71.167125,-12.493105,ok,"https://earth.google.com/web/@-12.493105,-71.167125,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_5,1,1.28,0.726,media,-69.629907,-12.738449,ok,"https://earth.google.com/web/@-12.738449,-69.629907,300a,600d,35y,0h,0t,0r",tala,hilera de aperturas nuevas en bosque
+hindcast_peru_2022_2023_5,7,0.21,0.671,media,-69.611812,-12.760329,ok,"https://earth.google.com/web/@-12.760329,-69.611812,300a,600d,35y,0h,0t,0r",rebrote,claro 2022 que reverdece
+hindcast_peru_2022_2023_2,7,0.12,0.617,media,-69.079319,-11.828628,ok,"https://earth.google.com/web/@-11.828628,-69.079319,300a,600d,35y,0h,0t,0r",otro,ampliacion de camino a chacras
+hindcast_peru_2022_2023_4,15,0.17,0.604,media,-71.162818,-12.522645,ok,"https://earth.google.com/web/@-12.522645,-71.162818,300a,600d,35y,0h,0t,0r",otro,sin cambio claro
+hindcast_peru_2022_2023_1,11,0.07,0.745,media,-70.631434,-12.988136,ok,"https://earth.google.com/web/@-12.988136,-70.631434,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_2,4,0.17,0.637,media,-69.072528,-11.836859,ok,"https://earth.google.com/web/@-11.836859,-69.072528,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_1,12,0.06,0.839,alta,-70.632402,-13.009327,ok,"https://earth.google.com/web/@-13.009327,-70.632402,300a,600d,35y,0h,0t,0r",otro,zona minera sin cambio en el punto
+hindcast_peru_2022_2023_4,11,0.19,0.651,media,-71.169257,-12.500681,ok,"https://earth.google.com/web/@-12.500681,-71.169257,300a,600d,35y,0h,0t,0r",chacra,roza junto al rio
+hindcast_peru_2022_2023_5,14,0.08,0.836,alta,-69.611234,-12.768921,ok,"https://earth.google.com/web/@-12.768921,-69.611234,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_3,9,0.07,0.661,media,-69.150291,-11.757472,ok,"https://earth.google.com/web/@-11.757472,-69.150291,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_2,3,0.2,0.666,media,-69.090562,-11.819219,ok,"https://earth.google.com/web/@-11.819219,-69.090562,300a,600d,35y,0h,0t,0r",rebrote,claro antiguo que rebrota
+hindcast_peru_2022_2023_5,8,0.22,0.605,media,-69.613661,-12.781801,ok,"https://earth.google.com/web/@-12.781801,-69.613661,300a,600d,35y,0h,0t,0r",otro,sendero junto a poblado
+hindcast_peru_2022_2023_2,5,0.13,0.749,media,-69.073307,-11.833016,ok,"https://earth.google.com/web/@-11.833016,-69.073307,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_3,13,0.07,0.628,media,-69.181369,-11.773506,ok,"https://earth.google.com/web/@-11.773506,-69.181369,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_4,1,0.76,0.766,alta,-71.171419,-12.489682,ok,"https://earth.google.com/web/@-12.489682,-71.171419,300a,600d,35y,0h,0t,0r",chacra,poblado y chacras
+hindcast_peru_2022_2023_5,18,0.07,0.61,media,-69.621521,-12.737384,ok,"https://earth.google.com/web/@-12.737384,-69.621521,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_3,11,0.07,0.646,media,-69.174596,-11.731097,ok,"https://earth.google.com/web/@-11.731097,-69.174596,300a,600d,35y,0h,0t,0r",rebrote,claro antiguo junto a carretera
+hindcast_peru_2022_2023_2,2,0.25,0.73,media,-69.072386,-11.823611,ok,"https://earth.google.com/web/@-11.823611,-69.072386,300a,600d,35y,0h,0t,0r",chacra,borde de chacras
+hindcast_peru_2022_2023_4,8,0.3,0.725,media,-71.167428,-12.4964,ok,"https://earth.google.com/web/@-12.496400,-71.167428,300a,600d,35y,0h,0t,0r",chacra,roza junto al rio
+hindcast_peru_2022_2023_3,12,0.06,0.733,media,-69.178019,-11.773373,ok,"https://earth.google.com/web/@-11.773373,-69.178019,300a,600d,35y,0h,0t,0r",otro,bosque entre dos desbroces nuevos
+hindcast_peru_2022_2023_1,9,0.12,0.634,media,-70.668515,-13.012667,ok,"https://earth.google.com/web/@-13.012667,-70.668515,300a,600d,35y,0h,0t,0r",otro,mineria
+hindcast_peru_2022_2023_1,2,0.32,0.863,alta,-70.648471,-12.999735,ok,"https://earth.google.com/web/@-12.999735,-70.648471,300a,600d,35y,0h,0t,0r",otro,mineria
+hindcast_peru_2022_2023_5,17,0.08,0.697,media,-69.624236,-12.736157,ok,"https://earth.google.com/web/@-12.736157,-69.624236,300a,600d,35y,0h,0t,0r",otro,"claro de un arbol, posible caida natural"
+hindcast_peru_2022_2023_1,8,0.13,0.847,alta,-70.62896,-13.004558,ok,"https://earth.google.com/web/@-13.004558,-70.628960,300a,600d,35y,0h,0t,0r",otro,mineria
+hindcast_peru_2022_2023_1,10,0.08,0.661,media,-70.646779,-13.001644,ok,"https://earth.google.com/web/@-13.001644,-70.646779,300a,600d,35y,0h,0t,0r",otro,mineria
+hindcast_peru_2022_2023_4,16,0.12,0.723,media,-71.171534,-12.492481,ok,"https://earth.google.com/web/@-12.492481,-71.171534,300a,600d,35y,0h,0t,0r",chacra,poblado
+hindcast_peru_2022_2023_3,7,0.09,0.709,media,-69.15698,-11.737935,ok,"https://earth.google.com/web/@-11.737935,-69.156980,300a,600d,35y,0h,0t,0r",otro,sin cambio claro
+hindcast_peru_2022_2023_3,3,0.53,0.613,media,-69.172007,-11.774145,ok,"https://earth.google.com/web/@-11.774145,-69.172007,300a,600d,35y,0h,0t,0r",chacra,roza compacta aislada
+hindcast_peru_2022_2023_4,4,0.41,0.742,media,-71.14236,-12.490182,ok,"https://earth.google.com/web/@-12.490182,-71.142360,300a,600d,35y,0h,0t,0r",chacra,roza junto al rio
+hindcast_peru_2022_2023_1,7,0.14,0.848,alta,-70.645046,-13.004501,ok,"https://earth.google.com/web/@-13.004501,-70.645046,300a,600d,35y,0h,0t,0r",otro,mineria
+hindcast_peru_2022_2023_2,1,0.48,0.616,media,-69.088723,-11.811126,ok,"https://earth.google.com/web/@-11.811126,-69.088723,300a,600d,35y,0h,0t,0r",chacra,borde de desbroce nuevo
+hindcast_peru_2022_2023_4,7,0.34,0.655,media,-71.156582,-12.519397,ok,"https://earth.google.com/web/@-12.519397,-71.156582,300a,600d,35y,0h,0t,0r",chacra,chacras junto a carretera
+hindcast_peru_2022_2023_5,10,0.15,0.667,media,-69.623548,-12.737379,ok,"https://earth.google.com/web/@-12.737379,-69.623548,300a,600d,35y,0h,0t,0r",otro,"sin cambio visible, a 100 m de la hilera de aperturas"
+hindcast_peru_2022_2023_5,3,0.5,0.684,media,-69.62811,-12.738499,ok,"https://earth.google.com/web/@-12.738499,-69.628110,300a,600d,35y,0h,0t,0r",tala,hilera de aperturas nuevas en bosque
+hindcast_peru_2022_2023_4,5,0.3,0.781,alta,-71.166406,-12.489677,ok,"https://earth.google.com/web/@-12.489677,-71.166406,300a,600d,35y,0h,0t,0r",chacra,chacras junto al rio
+hindcast_peru_2022_2023_3,2,0.51,0.7,media,-69.184097,-11.735793,ok,"https://earth.google.com/web/@-11.735793,-69.184097,300a,600d,35y,0h,0t,0r",chacra,borde de chacra que rebrota
+hindcast_peru_2022_2023_1,6,0.16,0.809,alta,-70.629817,-13.008665,ok,"https://earth.google.com/web/@-13.008665,-70.629817,300a,600d,35y,0h,0t,0r",otro,mineria
+hindcast_peru_2022_2023_4,19,0.07,0.665,media,-71.173364,-12.491292,ok,"https://earth.google.com/web/@-12.491292,-71.173364,300a,600d,35y,0h,0t,0r",chacra,poblado
+hindcast_peru_2022_2023_2,8,0.11,0.618,media,-69.078174,-11.836722,ok,"https://earth.google.com/web/@-11.836722,-69.078174,300a,600d,35y,0h,0t,0r",otro,sin cambio visible
+hindcast_peru_2022_2023_1,4,0.35,0.679,media,-70.633347,-12.998655,ok,"https://earth.google.com/web/@-12.998655,-70.633347,300a,600d,35y,0h,0t,0r",otro,camino nuevo en zona minera

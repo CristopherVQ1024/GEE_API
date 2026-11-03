@@ -58,11 +58,11 @@ def load_fold_checkpoints(checkpoints_dir: str, model_cfg: dict, device: torch.d
 
     loaded = []
     for p in ckpt_paths:
-        ckpt = torch.load(p, map_location=device)
+        ckpt = torch.load(p, map_location=device, weights_only=False)
         model = build_unet(
             encoder_name=model_cfg["encoder"],
             encoder_weights=None,  # los pesos vienen del checkpoint, no de ImageNet de nuevo
-            in_channels=model_cfg["in_channels"],
+            in_channels=ckpt["model_state_dict"]["encoder.conv1.weight"].shape[1],
             classes=model_cfg["classes"],
         ).to(device)
         model.load_state_dict(ckpt["model_state_dict"])

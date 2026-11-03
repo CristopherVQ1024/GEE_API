@@ -1,0 +1,198 @@
+===== 2026-11-02 23:02:28 mddneg build
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/ee/deprecation.py:215: DeprecationWarning: 
+
+Attention required for FAO/GAUL/2015/level1! You are using a deprecated asset.
+To make sure your code keeps working, please update it.
+This dataset has been superseded by FAO/GAUL/2025/level1
+
+Learn more: https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level1
+
+  warnings.warn(warning, category=DeprecationWarning)
+candidatos 45 (mineria 14, agro 31) -> elegidos 24
+        block_id     kind     lon     lat  anthro   mine  forest
+0   32719_36_840  mineria -70.162 -12.601   0.263  0.187   0.600
+1   32719_33_840  mineria -70.445 -12.600   0.327  0.198   0.528
+2   32719_42_840  mineria -69.597 -12.603   0.099  0.066   0.869
+3   32719_35_840  mineria -70.256 -12.600   0.287  0.173   0.575
+4   32719_34_840  mineria -70.351 -12.600   0.259  0.150   0.631
+5   32719_45_840  mineria -69.314 -12.603   0.497  0.057   0.404
+6   32719_33_839  mineria -70.446 -12.692   0.312  0.199   0.587
+7   32719_45_841  mineria -69.314 -12.511   0.135  0.045   0.813
+8   32719_45_851     agro -69.313 -11.585   0.257  0.000   0.742
+9   32719_43_852     agro -69.500 -11.492   0.218  0.000   0.782
+10  32719_43_836     agro -69.503 -12.973   0.088  0.000   0.836
+11  32719_46_851     agro -69.219 -11.585   0.118  0.000   0.882
+12  32719_42_835     agro -69.598 -13.066   0.086  0.000   0.862
+13  32719_43_855     agro -69.500 -11.214   0.141  0.000   0.858
+14  32719_45_850     agro -69.313 -11.677   0.122  0.000   0.877
+15  32719_47_839     agro -69.125 -12.696   0.299  0.000   0.685
+16  32719_43_853     agro -69.500 -11.399   0.504  0.000   0.476
+17  32719_42_855     agro -69.594 -11.214   0.228  0.000   0.772
+18  32719_43_854     agro -69.500 -11.307   0.453  0.000   0.543
+19  32719_47_844     agro -69.125 -12.233   0.321  0.000   0.675
+20  32719_46_842     agro -69.219 -12.418   0.242  0.000   0.734
+21  32719_41_854     agro -69.688 -11.306   0.252  0.000   0.746
+22  32719_42_853     agro -69.594 -11.399   0.243  0.000   0.737
+23  32719_47_846     agro -69.125 -12.048   0.245  0.000   0.749
+  32719_36_840: escenas 18+30, RAM pico del worker 2.9 GB
+[1/24] 32719_36_840 ok
+  32719_33_840: escenas 18+30, RAM pico del worker 2.9 GB
+[2/24] 32719_33_840 ok
+  32719_35_840: escenas 18+30, RAM pico del worker 3.9 GB
+[3/24] 32719_35_840 ok
+  32719_42_840: escenas 39+48, RAM pico del worker 4.0 GB
+[4/24] 32719_42_840 ok
+  32719_34_840: escenas 18+30, RAM pico del worker 4.5 GB
+[5/24] 32719_34_840 ok
+  32719_45_840: escenas 21+26, RAM pico del worker 4.2 GB
+[6/24] 32719_45_840 ok
+  32719_45_841: escenas 21+26, RAM pico del worker 2.8 GB
+[7/24] 32719_45_841 ok
+  32719_33_839: escenas 18+31, RAM pico del worker 3.0 GB
+[8/24] 32719_33_839 ok
+  32719_45_851: escenas 21+27, RAM pico del worker 3.6 GB
+[9/24] 32719_45_851 ok
+  32719_43_836: escenas 18+22, RAM pico del worker 3.6 GB
+[10/24] 32719_43_836 ok
+  32719_43_852: escenas 41+49, RAM pico del worker 4.0 GB
+[11/24] 32719_43_852 ok
+  32719_42_835: escenas 18+22, RAM pico del worker 4.0 GB
+[12/24] 32719_42_835 ok
+  32719_46_851: escenas 21+27, RAM pico del worker 2.4 GB
+[13/24] 32719_46_851 ok
+  32719_45_850: escenas 21+27, RAM pico del worker 3.5 GB
+[14/24] 32719_45_850 ok
+  32719_43_855: escenas 41+50, RAM pico del worker 3.0 GB
+[15/24] 32719_43_855 ok
+  32719_47_839: escenas 22+27, RAM pico del worker 4.0 GB
+[16/24] 32719_47_839 ok
+  32719_43_853: escenas 41+50, RAM pico del worker 4.2 GB
+[17/24] 32719_43_853 ok
+  32719_42_855: escenas 41+50, RAM pico del worker 3.3 GB
+[18/24] 32719_42_855 ok
+  32719_47_844: escenas 21+26, RAM pico del worker 3.7 GB
+[19/24] 32719_47_844 ok
+  32719_43_854: escenas 41+50, RAM pico del worker 4.8 GB
+[20/24] 32719_43_854 ok
+  32719_46_842: escenas 21+26, RAM pico del worker 4.3 GB
+[21/24] 32719_46_842 ok
+  32719_41_854: escenas 20+30, RAM pico del worker 2.9 GB
+[22/24] 32719_41_854 ok
+  32719_47_846: escenas 21+26, RAM pico del worker 3.6 GB
+[23/24] 32719_47_846 ok
+  32719_42_853: escenas 41+50, RAM pico del worker 3.3 GB
+[24/24] 32719_42_853 ok
+384 parches -> data/mddneg
+           n  noisy     neg     ign  anthro
+kind                                       
+agro     256     45  0.0003  0.0010  0.2379
+mineria  128      4  0.0022  0.0023  0.2694
+===== 23:31:46 radar train2023 y mddneg
+[100/640] train2023_32719_56_875_r0_c2 ok nan 0.000 (24 s)
+[200/640] train2023_32720_29_872_r1_c3 ok nan 0.000 (47 s)
+[300/640] train2023_32720_66_876_r2_c0 ok nan 0.000 (70 s)
+[400/640] train2023_32721_28_948_r3_c1 ok nan 0.000 (92 s)
+[500/640] train2023_32721_59_938_r1_c3 ok nan 0.000 (115 s)
+[600/640] train2023_32722_74_942_r1_c3 ok nan 0.000 (138 s)
+[640/640] train2023_32723_18_925_r3_c2 ok nan 0.000 (146 s)
+fin: 640 parches, 0 errores -> data/deter/train2023/images_s1
+[100/384] mddneg_32719_42_835_r0_c3 ok nan 0.000 (29 s)
+[200/384] mddneg_32719_43_853_r2_c0 ok nan 0.000 (57 s)
+[241/384] mddneg_32719_45_840_r0_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (129 s)
+[242/384] mddneg_32719_45_840_r0_c2 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (130 s)
+[243/384] mddneg_32719_45_840_r0_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (130 s)
+[244/384] mddneg_32719_45_840_r2_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (130 s)
+[245/384] mddneg_32719_45_840_r1_c2 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (130 s)
+[246/384] mddneg_32719_45_840_r1_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (131 s)
+[247/384] mddneg_32719_45_840_r2_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (131 s)
+[248/384] mddneg_32719_45_840_r2_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (131 s)
+[249/384] mddneg_32719_45_840_r1_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (131 s)
+[250/384] mddneg_32719_45_840_r0_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (131 s)
+[251/384] mddneg_32719_45_840_r1_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (132 s)
+[252/384] mddneg_32719_45_840_r2_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (132 s)
+[253/384] mddneg_32719_45_840_r3_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (194 s)
+[254/384] mddneg_32719_45_840_r3_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (194 s)
+[255/384] mddneg_32719_45_840_r3_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[256/384] mddneg_32719_45_840_r3_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[257/384] mddneg_32719_45_841_r1_c3 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[258/384] mddneg_32719_45_841_r0_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[259/384] mddneg_32719_45_841_r1_c0 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[260/384] mddneg_32719_45_841_r1_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[261/384] mddneg_32719_45_841_r0_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (195 s)
+[262/384] mddneg_32719_45_841_r0_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (196 s)
+[263/384] mddneg_32719_45_841_r1_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (196 s)
+[264/384] mddneg_32719_45_841_r0_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (197 s)
+[297/384] mddneg_32719_45_841_r2_c2 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (258 s)
+[298/384] mddneg_32719_45_841_r2_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (258 s)
+[299/384] mddneg_32719_45_841_r3_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (259 s)
+[300/384] mddneg_32719_45_841_r2_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (259 s)
+[301/384] mddneg_32719_45_841_r3_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (259 s)
+[302/384] mddneg_32719_45_841_r3_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (259 s)
+[303/384] mddneg_32719_45_841_r2_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (259 s)
+[304/384] mddneg_32719_45_841_r3_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (259 s)
+[305/384] mddneg_32719_46_842_r0_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (289 s)
+[306/384] mddneg_32719_46_842_r0_c1 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (290 s)
+[307/384] mddneg_32719_46_842_r0_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (291 s)
+[308/384] mddneg_32719_46_842_r0_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (292 s)
+[309/384] mddneg_32719_46_842_r1_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (321 s)
+[310/384] mddneg_32719_46_842_r2_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (322 s)
+[311/384] mddneg_32719_46_842_r1_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (322 s)
+[312/384] mddneg_32719_46_842_r2_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (323 s)
+[313/384] mddneg_32719_46_842_r1_c2 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (323 s)
+[314/384] mddneg_32719_46_842_r2_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (323 s)
+[315/384] mddneg_32719_46_842_r2_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (323 s)
+[316/384] mddneg_32719_46_842_r1_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (324 s)
+[333/384] mddneg_32719_46_842_r3_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (352 s)
+[334/384] mddneg_32719_46_842_r3_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (353 s)
+[335/384] mddneg_32719_46_842_r3_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (356 s)
+[336/384] mddneg_32719_46_842_r3_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (356 s)
+[337/384] mddneg_32719_47_839_r0_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (390 s)
+[338/384] mddneg_32719_47_839_r0_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (391 s)
+[339/384] mddneg_32719_47_839_r1_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (392 s)
+[340/384] mddneg_32719_47_839_r0_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (392 s)
+[341/384] mddneg_32719_47_839_r0_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (392 s)
+[342/384] mddneg_32719_47_839_r1_c1 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (394 s)
+[343/384] mddneg_32719_47_839_r1_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (395 s)
+[344/384] mddneg_32719_47_839_r1_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (395 s)
+[345/384] mddneg_32719_47_839_r2_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (416 s)
+[346/384] mddneg_32719_47_839_r2_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (417 s)
+[347/384] mddneg_32719_47_839_r2_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (418 s)
+[348/384] mddneg_32719_47_839_r2_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (420 s)
+[349/384] mddneg_32719_47_839_r3_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (454 s)
+[350/384] mddneg_32719_47_839_r3_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (455 s)
+[351/384] mddneg_32719_47_839_r3_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (455 s)
+[352/384] mddneg_32719_47_839_r3_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (456 s)
+[353/384] mddneg_32719_47_844_r0_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (456 s)
+[354/384] mddneg_32719_47_844_r0_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (459 s)
+[355/384] mddneg_32719_47_844_r0_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (459 s)
+[356/384] mddneg_32719_47_844_r0_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (460 s)
+[357/384] mddneg_32719_47_844_r1_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (480 s)
+[358/384] mddneg_32719_47_844_r1_c1 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (480 s)
+[359/384] mddneg_32719_47_844_r1_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (483 s)
+[360/384] mddneg_32719_47_844_r1_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (485 s)
+[361/384] mddneg_32719_47_844_r2_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (517 s)
+[362/384] mddneg_32719_47_844_r2_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (518 s)
+[363/384] mddneg_32719_47_844_r2_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (519 s)
+[364/384] mddneg_32719_47_844_r2_c3 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (520 s)
+[365/384] mddneg_32719_47_844_r3_c0 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (520 s)
+[366/384] mddneg_32719_47_844_r3_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (522 s)
+[367/384] mddneg_32719_47_844_r3_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (523 s)
+[368/384] mddneg_32719_47_844_r3_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (523 s)
+[369/384] mddneg_32719_47_846_r0_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (542 s)
+[370/384] mddneg_32719_47_846_r0_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (545 s)
+[371/384] mddneg_32719_47_846_r0_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (547 s)
+[372/384] mddneg_32719_47_846_r0_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (549 s)
+[373/384] mddneg_32719_47_846_r1_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (581 s)
+[374/384] mddneg_32719_47_846_r1_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (582 s)
+[375/384] mddneg_32719_47_846_r1_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (583 s)
+[376/384] mddneg_32719_47_846_r1_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (584 s)
+[377/384] mddneg_32719_47_846_r2_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (584 s)
+[378/384] mddneg_32719_47_846_r2_c1 ERROR EEException: Image.select: Band pattern 'VV' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (585 s)
+[379/384] mddneg_32719_47_846_r2_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (587 s)
+[380/384] mddneg_32719_47_846_r2_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (587 s)
+[381/384] mddneg_32719_47_846_r3_c0 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (606 s)
+[382/384] mddneg_32719_47_846_r3_c1 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (607 s)
+[383/384] mddneg_32719_47_846_r3_c2 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (612 s)
+[384/384] mddneg_32719_47_846_r3_c3 ERROR EEException: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/guides/debugging#no-bands (613 s)
+fin: 384 parches, 96 errores -> data/mddneg/images_s1
+===== fin 23:44:34

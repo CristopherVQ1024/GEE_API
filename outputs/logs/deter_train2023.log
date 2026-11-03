@@ -1,0 +1,151 @@
+===== 2026-11-02 22:08:43 train2023 workers 2 =====
+    n  cs_km2
+uf           
+AC  7    19.1
+AM  7    77.3
+MA  1     5.5
+MT  8   176.3
+PA  8   171.9
+RO  7    39.6
+RR  2    11.7
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (22 escenas)
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (49 escenas)
+  32721_53_854: escenas 21+22, RAM pico del worker 2.7 GB
+[1/40] 32721_53_854 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (19 escenas)
+  32721_51_943: escenas 19+21, RAM pico del worker 3.6 GB
+[2/40] 32721_51_943 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (22 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32722_55_947: escenas 25+24, RAM pico del worker 2.8 GB
+[3/40] 32722_55_947 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (24 escenas)
+  32720_45_876: escenas 22+22, RAM pico del worker 4.0 GB
+[4/40] 32720_45_876 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (39 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32621_22_10: escenas 13+19, RAM pico del worker 3.9 GB
+[5/40] 32621_22_10 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (43 escenas)
+  32723_18_925: escenas 39+44, RAM pico del worker 3.3 GB
+[6/40] 32723_18_925 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (45 escenas)
+  32719_54_869: escenas 20+22, RAM pico del worker 4.3 GB
+[7/40] 32719_54_869 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (46 escenas)
+  32721_59_938: escenas 22+21, RAM pico del worker 3.6 GB
+[8/40] 32721_59_938 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (78 escenas)
+  32721_76_846: escenas 45+49, RAM pico del worker 3.2 GB
+[9/40] 32721_76_846 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (43 escenas)
+  32720_29_872: escenas 22+23, RAM pico del worker 3.7 GB
+[10/40] 32720_29_872 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (20 escenas)
+  32719_76_878: escenas 42+46, RAM pico del worker 4.6 GB
+[11/40] 32719_76_878 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (11 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32719_56_875: escenas 20+21, RAM pico del worker 4.0 GB
+[12/40] 32719_56_875 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (21 escenas)
+  32621_18_10: escenas 11+18, RAM pico del worker 2.8 GB
+[13/40] 32621_18_10 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (22 escenas)
+  32722_74_942: escenas 21+20, RAM pico del worker 2.7 GB
+[14/40] 32722_74_942 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (19 escenas)
+  32721_26_851: escenas 22+22, RAM pico del worker 3.7 GB
+[15/40] 32721_26_851 ok
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (22 escenas)
+  32721_51_944: escenas 19+21, RAM pico del worker 3.7 GB
+[16/40] 32721_51_944 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (43 escenas)
+  32720_56_882: escenas 21+21, RAM pico del worker 4.0 GB
+[17/40] 32720_56_882 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (25 escenas)
+  32722_54_948: escenas 25+24, RAM pico del worker 2.7 GB
+[18/40] 32722_54_948 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (40 escenas)
+  32719_54_868: escenas 20+22, RAM pico del worker 4.1 GB
+[19/40] 32719_54_868 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (19 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32721_28_948: escenas 19+22, RAM pico del worker 2.7 GB
+[20/40] 32721_28_948 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (22 escenas)
+  32721_23_876: escenas 21+24, RAM pico del worker 4.0 GB
+[21/40] 32721_23_876 ok
+  32720_62_875: escenas 22+18, RAM pico del worker 3.5 GB
+[22/40] 32720_62_875 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (81 escenas)
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (35 escenas)
+  32721_49_958: escenas 19+21, RAM pico del worker 4.0 GB
+[23/40] 32721_49_958 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (20 escenas)
+  32720_72_874: escenas 20+24, RAM pico del worker 2.7 GB
+[24/40] 32720_72_874 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (78 escenas)
+  32719_49_880: escenas 40+42, RAM pico del worker 4.7 GB
+[25/40] 32719_49_880 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (21 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32720_63_837: escenas 21+23, RAM pico del worker 2.6 GB
+[26/40] 32720_63_837 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (39 escenas)
+  32719_77_878: escenas 42+46, RAM pico del worker 4.1 GB
+[27/40] 32719_77_878 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (18 escenas)
+  32719_40_881: escenas 21+21, RAM pico del worker 3.6 GB
+[28/40] 32719_40_881 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (23 escenas)
+  32721_60_948: escenas 18+19, RAM pico del worker 4.1 GB
+[29/40] 32721_60_948 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (84 escenas)
+  32721_53_855: escenas 21+22, RAM pico del worker 4.0 GB
+[30/40] 32721_53_855 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (44 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32720_68_845: escenas 21+24, RAM pico del worker 2.7 GB
+[31/40] 32720_68_845 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (38 escenas)
+  32719_78_878: escenas 22+24, RAM pico del worker 2.9 GB
+[32/40] 32719_78_878 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (21 escenas)
+  32719_59_863: escenas 20+22, RAM pico del worker 3.6 GB
+[33/40] 32719_59_863 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (21 escenas)
+  32722_75_939: escenas 21+20, RAM pico del worker 3.8 GB
+[34/40] 32722_75_939 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+  32721_18_871: escenas 21+24, RAM pico del worker 4.2 GB
+[35/40] 32721_18_871 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (21 escenas)
+  32721_29_949: escenas 19+23, RAM pico del worker 4.1 GB
+[36/40] 32721_29_949 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (19 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+  32720_64_841: escenas 21+24, RAM pico del worker 2.7 GB
+[37/40] 32720_64_841 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (22 escenas)
+  32719_60_863: escenas 19+22, RAM pico del worker 2.6 GB
+[38/40] 32719_60_863 ok
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (43 escenas)
+  32721_71_938: escenas 21+24, RAM pico del worker 3.6 GB
+[39/40] 32721_71_938 ok
+  32720_66_876: escenas 43+42, RAM pico del worker 4.1 GB
+[40/40] 32720_66_876 ok
+640 parches -> data/deter/train2023

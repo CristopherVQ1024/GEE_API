@@ -1,0 +1,13 @@
+Revisadas 60 de 60
+ confianza  n  tala  precision  ic95_bajo  ic95_alto
+      alta 16     2      0.125      0.035      0.360
+     media 44     3      0.068      0.023      0.182
+      baja  0     0        NaN        NaN        NaN
+alta+media 60     5      0.083      0.036      0.181
+     todas 60     5      0.083      0.036      0.181
+
+Origen de los falsos positivos:
+veredicto
+otro       29
+chacra     21
+rebrote     5

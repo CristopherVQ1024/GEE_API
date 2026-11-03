@@ -1,0 +1,114 @@
+{
+ "n_patches": 512,
+ "tag": "v9ctl",
+ "ckpt": "outputs/v9ctl/checkpoints",
+ "thr": 0.5,
+ "tta": false,
+ "patch": {
+  "n_pos": 175,
+  "n_neg": 196,
+  "top100": {
+   "auc": 0.862,
+   "auc_ic95": [
+    0.82,
+    0.9
+   ],
+   "ap": 0.863,
+   "base": 0.472
+  },
+  "frac": {
+   "auc": 0.815,
+   "auc_ic95": [
+    0.777,
+    0.855
+   ],
+   "ap": 0.771,
+   "base": 0.472
+  }
+ },
+ "patch_hard_neg": {
+  "n_pos": 175,
+  "n_neg": 10,
+  "auc_top100": 0.801,
+  "auc_ic95": [
+   0.643,
+   0.925
+  ],
+  "auc_frac": 0.79
+ },
+ "patch_by_uf": {
+  "AC": {
+   "n_pos": 26,
+   "n_neg": 34,
+   "auc_top100": 0.886
+  },
+  "AM": {
+   "n_pos": 27,
+   "n_neg": 31,
+   "auc_top100": 0.888
+  },
+  "AP": {
+   "n_pos": 16,
+   "n_neg": 31,
+   "auc_top100": 0.863
+  },
+  "MA": {
+   "n_pos": 1,
+   "n_neg": 12,
+   "auc_top100": 1.0
+  },
+  "MT": {
+   "n_pos": 36,
+   "n_neg": 27,
+   "auc_top100": 0.943
+  },
+  "PA": {
+   "n_pos": 39,
+   "n_neg": 14,
+   "auc_top100": 0.828
+  },
+  "RO": {
+   "n_pos": 16,
+   "n_neg": 18,
+   "auc_top100": 0.955
+  },
+  "RR": {
+   "n_pos": 14,
+   "n_neg": 29,
+   "auc_top100": 0.98
+  }
+ },
+ "pixel": {
+  "det_density": {
+   "cs": 0.06829,
+   "cs_other": 0.02021,
+   "other": 0.05594,
+   "clean_forest": 0.00605
+  },
+  "lift_cs_vs_clean_forest": 11.29,
+  "lift_other_vs_clean_forest": 9.25,
+  "share_of_detections_in_cs": 0.567
+ },
+ "polygon": {
+  "n": 246,
+  "clean_density_p95": 0.0062,
+  "hit_rate": 0.528,
+  "chance_hit_rate": 0.05,
+  "median_density_ratio": 1.68,
+  "hit_rate_by_uf": {
+   "AC": 0.441,
+   "AM": 0.615,
+   "AP": 0.84,
+   "MA": 0.5,
+   "MT": 0.423,
+   "PA": 0.278,
+   "RO": 0.762,
+   "RR": 0.842
+  }
+ },
+ "block_spearman_det_vs_deter_area": {
+  "rho": 0.034,
+  "p": 0.853,
+  "n": 32
+ }
+}

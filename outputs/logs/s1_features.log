@@ -1,0 +1,32 @@
+===== 2026-11-02 22:10:00
+[100/600] tahuamanu_r008_c007 ok nan 0.000 (29 s)
+[200/600] tambopata_r003_c008 ok nan 0.000 (61 s)
+[300/600] tambopata_r007_c014 ok nan 0.000 (93 s)
+[400/600] tambopata_r011_c016 ok nan 0.000 (126 s)
+[500/600] tambopata_r015_c016 ok nan 0.000 (157 s)
+[600/600] tambopata_r019_c016 ok nan 0.000 (183 s)
+fin: 600 parches, 0 errores -> data/processed/images_s1
+[100/640] train2025_32719_38_881_r0_c3 ok nan 0.000 (28 s)
+[200/640] train2025_32719_61_866_r2_c0 ok nan 0.000 (55 s)
+[300/640] train2025_32720_57_837_r2_c3 ok nan 0.000 (81 s)
+[400/640] train2025_32721_27_948_r3_c1 ok nan 0.000 (106 s)
+[500/640] train2025_32721_69_845_r1_c3 ok nan 0.000 (130 s)
+[600/640] train2025_32722_25_947_r2_c3 ok nan 0.000 (153 s)
+[640/640] train2025_32722_41_957_r3_c2 ok nan 0.000 (161 s)
+fin: 640 parches, 0 errores -> data/deter/train2025/images_s1
+[100/640] train2024_32719_40_881_r1_c0 ok nan 0.000 (25 s)
+[200/640] train2024_32719_55_867_r2_c2 ok nan 0.000 (49 s)
+[300/640] train2024_32720_64_875_r2_c0 ok nan 0.000 (71 s)
+[400/640] train2024_32721_27_945_r3_c3 ok nan 0.000 (93 s)
+[500/640] train2024_32721_61_855_r1_c0 ok nan 0.000 (116 s)
+[600/640] train2024_32722_56_947_r2_c2 ok nan 0.000 (138 s)
+[640/640] train2024_32723_17_939_r3_c0 ok nan 0.000 (151 s)
+fin: 640 parches, 0 errores -> data/deter/train2024/images_s1
+[100/512] test2026_32622_37_1_r3_c3 ok nan 0.000 (26 s)
+[200/512] test2026_32719_80_875_r1_c2 ok nan 0.000 (52 s)
+[300/512] test2026_32721_23_850_r2_c2 ok nan 0.000 (76 s)
+[400/512] test2026_32721_45_839_r3_c3 ok nan 0.000 (99 s)
+[500/512] test2026_32723_25_931_r1_c0 ok nan 0.000 (123 s)
+[512/512] test2026_32723_25_931_r3_c3 ok nan 0.000 (125 s)
+fin: 512 parches, 0 errores -> data/deter/test2026/images_s1
+===== fin 22:20:41

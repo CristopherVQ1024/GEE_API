@@ -1,0 +1,117 @@
+== hindcast_peru_2022_2023_1 20:18:29
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (15 escenas)
+Escenas: 15 + 16; píxeles válidos 99%
+
+11 detecciones de confianza alta o media, 2.3 ha (1 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1    0.55 ha  prob 0.91 (alta)  -13.01944, -70.66344  calidad ok
+  #  2    0.32 ha  prob 0.86 (alta)  -12.99973, -70.64847  calidad ok
+  #  3    0.32 ha  prob 0.76 (alta)  -12.99953, -70.67336  calidad ok
+  #  4    0.35 ha  prob 0.68 (media)  -12.99865, -70.63335  calidad ok
+  #  6    0.16 ha  prob 0.81 (alta)  -13.00867, -70.62982  calidad ok
+  #  7    0.14 ha  prob 0.85 (alta)  -13.00450, -70.64505  calidad ok
+  #  8    0.13 ha  prob 0.85 (alta)  -13.00456, -70.62896  calidad ok
+  #  9    0.12 ha  prob 0.63 (media)  -13.01267, -70.66851  calidad ok
+  # 10    0.08 ha  prob 0.66 (media)  -13.00164, -70.64678  calidad ok
+  # 11    0.07 ha  prob 0.74 (media)  -12.98814, -70.63143  calidad ok
+  # 12    0.06 ha  prob 0.84 (alta)  -13.00933, -70.63240  calidad ok
+
+Salida en outputs/predictions/hindcast_peru_2022_2023_1/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_peru_2022_2023_2 20:19:46
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 19 + 23; píxeles válidos 100%
+
+7 detecciones de confianza alta o media, 1.46 ha (6 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1    0.48 ha  prob 0.62 (media)  -11.81113, -69.08872  calidad ok
+  #  2    0.25 ha  prob 0.73 (media)  -11.82361, -69.07239  calidad ok
+  #  3     0.2 ha  prob 0.67 (media)  -11.81922, -69.09056  calidad ok
+  #  4    0.17 ha  prob 0.64 (media)  -11.83686, -69.07253  calidad ok
+  #  5    0.13 ha  prob 0.75 (media)  -11.83302, -69.07331  calidad ok
+  #  7    0.12 ha  prob 0.62 (media)  -11.82863, -69.07932  calidad ok
+  #  8    0.11 ha  prob 0.62 (media)  -11.83672, -69.07817  calidad ok
+
+Salida en outputs/predictions/hindcast_peru_2022_2023_2/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_peru_2022_2023_3 20:21:57
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 19 + 23; píxeles válidos 100%
+
+11 detecciones de confianza alta o media, 2.43 ha (5 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  2    0.51 ha  prob 0.70 (media)  -11.73579, -69.18410  calidad ok
+  #  3    0.53 ha  prob 0.61 (media)  -11.77415, -69.17201  calidad ok
+  #  4    0.45 ha  prob 0.64 (media)  -11.73317, -69.18153  calidad ok
+  #  5    0.27 ha  prob 0.69 (media)  -11.73907, -69.15597  calidad ok
+  #  6    0.25 ha  prob 0.61 (media)  -11.73638, -69.18694  calidad ok
+  #  7    0.09 ha  prob 0.71 (media)  -11.73794, -69.15698  calidad ok
+  #  9    0.07 ha  prob 0.66 (media)  -11.75747, -69.15029  calidad ok
+  # 11    0.07 ha  prob 0.65 (media)  -11.73110, -69.17460  calidad ok
+  # 12    0.06 ha  prob 0.73 (media)  -11.77337, -69.17802  calidad ok
+  # 13    0.07 ha  prob 0.63 (media)  -11.77351, -69.18137  calidad ok
+  # 15    0.06 ha  prob 0.60 (media)  -11.76817, -69.17673  calidad ok
+
+Salida en outputs/predictions/hindcast_peru_2022_2023_3/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_peru_2022_2023_4 20:24:30
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (15 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 15 + 16; píxeles válidos 100%
+
+17 detecciones de confianza alta o media, 4.77 ha (9 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1    0.76 ha  prob 0.77 (alta)  -12.48968, -71.17142  calidad ok
+  #  2    0.55 ha  prob 0.73 (media)  -12.49790, -71.17172  calidad ok
+  #  3    0.41 ha  prob 0.79 (alta)  -12.49923, -71.16433  calidad ok
+  #  4    0.41 ha  prob 0.74 (media)  -12.49018, -71.14236  calidad ok
+  #  5     0.3 ha  prob 0.78 (alta)  -12.48968, -71.16641  calidad ok
+  #  6    0.37 ha  prob 0.62 (media)  -12.50017, -71.17077  calidad ok
+  #  7    0.34 ha  prob 0.66 (media)  -12.51940, -71.15658  calidad ok
+  #  8     0.3 ha  prob 0.72 (media)  -12.49640, -71.16743  calidad ok
+  #  9    0.19 ha  prob 0.91 (alta)  -12.49156, -71.16748  calidad ok
+  # 10    0.21 ha  prob 0.79 (alta)  -12.49074, -71.16862  calidad ok
+  # 11    0.19 ha  prob 0.65 (media)  -12.50068, -71.16926  calidad ok
+  # 12    0.16 ha  prob 0.76 (alta)  -12.50641, -71.14728  calidad ok
+  # 14    0.11 ha  prob 0.96 (alta)  -12.49310, -71.16712  calidad ok
+  # 15    0.17 ha  prob 0.60 (media)  -12.52265, -71.16282  calidad ok
+  # 16    0.12 ha  prob 0.72 (media)  -12.49248, -71.17153  calidad ok
+
+Salida en outputs/predictions/hindcast_peru_2022_2023_4/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_peru_2022_2023_5 20:25:25
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (30 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 17 + 22; píxeles válidos 100%
+
+13 detecciones de confianza alta o media, 4.09 ha (7 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1    1.28 ha  prob 0.73 (media)  -12.73845, -69.62991  calidad ok
+  #  2    0.74 ha  prob 0.67 (media)  -12.73914, -69.62498  calidad ok
+  #  3     0.5 ha  prob 0.68 (media)  -12.73850, -69.62811  calidad ok
+  #  5    0.42 ha  prob 0.64 (media)  -12.77405, -69.62092  calidad ok
+  #  6     0.2 ha  prob 0.77 (alta)  -12.78101, -69.60573  calidad ok
+  #  7    0.21 ha  prob 0.67 (media)  -12.76033, -69.61181  calidad ok
+  #  8    0.22 ha  prob 0.60 (media)  -12.78180, -69.61366  calidad ok
+  # 10    0.15 ha  prob 0.67 (media)  -12.73738, -69.62355  calidad ok
+  # 14    0.08 ha  prob 0.84 (alta)  -12.76892, -69.61123  calidad ok
+  # 16    0.09 ha  prob 0.62 (media)  -12.75873, -69.59905  calidad ok
+  # 17    0.08 ha  prob 0.70 (media)  -12.73616, -69.62424  calidad ok
+  # 18    0.07 ha  prob 0.61 (media)  -12.73738, -69.62152  calidad ok
+  # 20    0.05 ha  prob 0.60 (media)  -12.76302, -69.60362  calidad ok
+
+Salida en outputs/predictions/hindcast_peru_2022_2023_5/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_peru_2022_2023_6 20:27:23
+Zona 5.12 km × 5.12 km en EPSG:32718; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (69 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 39 + 41; píxeles válidos 100%
+
+1 detecciones de confianza alta o media, 0.05 ha (5 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  4    0.05 ha  prob 0.68 (media)  -11.77256, -72.06657  calidad ok
+
+Salida en outputs/predictions/hindcast_peru_2022_2023_6/ (abrir detecciones.kml en Google Earth y panel.png)
+== fin 20:31:48

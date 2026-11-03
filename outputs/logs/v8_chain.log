@@ -1,0 +1,390 @@
+===== 2026-11-02 23:45:52 etiquetas train2023 y metadata v8
+      n  noisy     pos     ign      cs
+uf                                    
+AC  112      3  0.0019  0.1651  0.0245
+AM  112      1  0.0076  0.1047  0.0987
+MA   16      6  0.0041  0.0049  0.0522
+MT  128      2  0.0132  0.2245  0.1810
+PA  128      6  0.0109  0.1068  0.1667
+RO  112      0  0.0047  0.0758  0.0525
+RR   32      0  0.0062  0.0422  0.0557
+parches sin radar: 90
+source            deter  mdd  mddneg
+fold                                
+0                   298   92      74
+1                   420   96      60
+2                   355   96      72
+3                   532   94      80
+4                   262   87      49
+external_holdout      0  114       0
+2781 parches -> data/processed/patches_metadata_v8.csv
+===== 23:46:04 entrenar v8a
+FALLO train v8a
+===== 23:46:42 entrenar v8b
+===== 00:27:01 entrenar v8c
+== hindcast_v8a_2022_2023_1 00:58:36
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (15 escenas)
+Escenas: 15 + 16; píxeles válidos 99%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO hindcast_v8a_2022_2023_1
+== hindcast_v8a_2022_2023_2 00:59:42
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+Escenas: 19 + 23; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO hindcast_v8a_2022_2023_2
+== hindcast_v8a_2022_2023_3 01:01:48
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+Escenas: 19 + 23; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO hindcast_v8a_2022_2023_3
+== hindcast_v8a_2022_2023_4 01:04:05
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (15 escenas)
+Escenas: 15 + 16; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO hindcast_v8a_2022_2023_4
+== hindcast_v8a_2022_2023_5 01:04:49
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (30 escenas)
+Escenas: 17 + 22; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO hindcast_v8a_2022_2023_5
+== hindcast_v8a_2022_2023_6 01:06:42
+Zona 5.12 km × 5.12 km en EPSG:32718; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (69 escenas)
+Escenas: 39 + 41; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO hindcast_v8a_2022_2023_6
+== v8a_control_tahuamanu 01:10:54
+Zona 2.56 km × 2.56 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 20 + 30; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO v8a_control_tahuamanu
+== v8a_zona_m69p89_m12p82 01:12:17
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 35 + 42; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO v8a_zona_m69p89_m12p82
+== v8a_huepetuhe_mineria 01:15:23
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+Escenas: 16 + 25; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO v8a_huepetuhe_mineria
+== v8a_prueba_tambopata 01:16:07
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 22 + 27; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO v8a_prueba_tambopata
+== v8a_manu_intacto 01:18:15
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+Escenas: 16 + 28; píxeles válidos 100%
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 253, in <module>
+    main()
+    ~~~~^^
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/predict_area.py", line 205, in main
+    models = load_fold_checkpoints(a.ckpt or cfg["paths"]["checkpoints"], cfg["model"], dev)
+  File "/home/cristopher/Documentos/GitHub/GEE_API/src/evaluate.py", line 55, in load_fold_checkpoints
+    raise FileNotFoundError(
+        f"No se encontraron checkpoints en {checkpoints_dir}. Corre src/train.py primero."
+    )
+FileNotFoundError: No se encontraron checkpoints en outputs/v8a/checkpoints. Corre src/train.py primero.
+FALLO v8a_manu_intacto
+===== fin 2026-11-03 01:20:04
+===== 2026-11-03 06:46:58 etiquetas train2023 y metadata v8
+parches sin radar, se excluyen: 90 {'mddneg': 90}
+source            deter  mdd  mddneg
+fold                                
+0                   298   92      58
+1                   420   96      45
+2                   355   96      29
+3                   532   94      64
+4                   262   87      49
+external_holdout      0  114       0
+2691 parches -> data/processed/patches_metadata_v8.csv
+===== 06:46:59 entrenar v8a
+v8b ya entrenado
+v8c ya entrenado
+== hindcast_v8a_2022_2023_1 07:35:37
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (15 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 15 + 16; píxeles válidos 99%
+Sentinel-1 2022 y 2023: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (1 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/hindcast_v8a_2022_2023_1/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_v8a_2022_2023_2 07:36:55
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 19 + 23; píxeles válidos 100%
+Sentinel-1 2022 y 2023: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/hindcast_v8a_2022_2023_2/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_v8a_2022_2023_3 07:39:26
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (37 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 19 + 23; píxeles válidos 100%
+Sentinel-1 2022 y 2023: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/hindcast_v8a_2022_2023_3/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_v8a_2022_2023_4 07:41:48
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (15 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 15 + 16; píxeles válidos 100%
+Sentinel-1 2022 y 2023: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/hindcast_v8a_2022_2023_4/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_v8a_2022_2023_5 07:42:43
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (30 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 17 + 22; píxeles válidos 100%
+Sentinel-1 2022 y 2023: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/hindcast_v8a_2022_2023_5/ (abrir detecciones.kml en Google Earth y panel.png)
+== hindcast_v8a_2022_2023_6 07:44:32
+Zona 5.12 km × 5.12 km en EPSG:32718; descargando Sentinel-2 2022 y 2023...
+Aviso: 2022 sin escenas en sentinel-2-c1-l2a, se usa sentinel-2-l2a (69 escenas)
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 39 + 41; píxeles válidos 100%
+Sentinel-1 2022 y 2023: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/hindcast_v8a_2022_2023_6/ (abrir detecciones.kml en Google Earth y panel.png)
+== v8a_control_tahuamanu 07:48:50
+Zona 2.56 km × 2.56 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 20 + 30; píxeles válidos 100%
+Sentinel-1 2024 y 2025: píxeles sin dato 0.0%
+
+50 detecciones de confianza alta o media, 37.84 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/1
+  #  1   25.86 ha  prob 0.86 (alta)  -10.98351, -69.80844  calidad ok
+  #  2    3.05 ha  prob 0.85 (alta)  -10.99187, -69.81126  calidad ok
+  #  3    1.43 ha  prob 0.80 (alta)  -10.99779, -69.80999  calidad ok
+  #  4    0.49 ha  prob 0.87 (alta)  -10.98629, -69.80200  calidad ok
+  #  5    0.44 ha  prob 0.92 (alta)  -10.97603, -69.81657  calidad ok
+  #  6    0.36 ha  prob 0.84 (alta)  -10.98788, -69.81427  calidad ok
+  #  7    0.31 ha  prob 0.86 (alta)  -10.99422, -69.81167  calidad ok
+  #  8     0.3 ha  prob 0.86 (alta)  -10.99562, -69.81095  calidad ok
+  #  9    0.29 ha  prob 0.86 (alta)  -10.98231, -69.81608  calidad ok
+  # 10    0.28 ha  prob 0.83 (alta)  -10.98984, -69.80745  calidad ok
+  # 11    0.28 ha  prob 0.79 (alta)  -10.97727, -69.81012  calidad ok
+  # 12    0.26 ha  prob 0.83 (alta)  -10.98318, -69.81508  calidad ok
+  # 13    0.24 ha  prob 0.84 (alta)  -10.98141, -69.81457  calidad ok
+  # 14    0.22 ha  prob 0.87 (alta)  -10.99569, -69.80079  calidad ok
+  # 15    0.21 ha  prob 0.84 (alta)  -10.98961, -69.81013  calidad ok
+
+Salida en outputs/predictions/v8a_control_tahuamanu/ (abrir detecciones.kml en Google Earth y panel.png)
+== v8a_zona_m69p89_m12p82 07:50:20
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 35 + 42; píxeles válidos 100%
+Sentinel-1 2024 y 2025: píxeles sin dato 0.0%
+
+29 detecciones de confianza alta o media, 6.57 ha (4 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1    0.99 ha  prob 0.76 (alta)  -12.82458, -69.89462  calidad ok
+  #  2    0.92 ha  prob 0.80 (alta)  -12.81414, -69.87947  calidad ok
+  #  3    0.62 ha  prob 0.95 (alta)  -12.84155, -69.89067  calidad ok
+  #  4     0.5 ha  prob 0.87 (alta)  -12.83723, -69.90890  calidad ok
+  #  5    0.48 ha  prob 0.88 (alta)  -12.82762, -69.87726  calidad ok
+  #  6    0.37 ha  prob 0.83 (alta)  -12.81983, -69.89502  calidad ok
+  #  7    0.34 ha  prob 0.79 (alta)  -12.82703, -69.89090  calidad ok
+  #  8    0.32 ha  prob 0.75 (media)  -12.83544, -69.91640  calidad ok
+  #  9    0.19 ha  prob 0.74 (media)  -12.84480, -69.87801  calidad ok
+  # 10    0.15 ha  prob 0.88 (alta)  -12.80868, -69.89120  calidad ok
+  # 11    0.17 ha  prob 0.76 (alta)  -12.82602, -69.89665  calidad ok
+  # 12    0.13 ha  prob 0.85 (alta)  -12.82301, -69.89061  calidad ok
+  # 13    0.13 ha  prob 0.84 (alta)  -12.84064, -69.91799  calidad ok
+  # 14    0.11 ha  prob 0.87 (alta)  -12.84266, -69.88280  calidad ok
+  # 15    0.11 ha  prob 0.85 (alta)  -12.83785, -69.87255  calidad ok
+
+Salida en outputs/predictions/v8a_zona_m69p89_m12p82/ (abrir detecciones.kml en Google Earth y panel.png)
+== v8a_huepetuhe_mineria 07:53:32
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+/home/cristopher/Documentos/GitHub/GEE_API/.venv-gpu/lib/python3.13/site-packages/rasterio/warp.py:390: NotGeoreferencedWarning: Dataset has no geotransform, gcps, or rpcs. The identity matrix will be returned.
+  dest = _reproject(
+Escenas: 16 + 25; píxeles válidos 100%
+Sentinel-1 2024 y 2025: píxeles sin dato 0.0%
+
+12 detecciones de confianza alta o media, 3.22 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1     0.8 ha  prob 0.86 (alta)  -12.97619, -70.50646  calidad baja
+  #  2    0.63 ha  prob 0.76 (alta)  -12.97514, -70.52304  calidad baja
+  #  3    0.51 ha  prob 0.80 (alta)  -12.98235, -70.51926  calidad baja
+  #  4    0.31 ha  prob 0.86 (alta)  -12.96878, -70.50628  calidad baja
+  #  5    0.23 ha  prob 0.81 (alta)  -12.97036, -70.50647  calidad baja
+  #  6    0.13 ha  prob 0.83 (alta)  -12.96778, -70.52913  calidad baja
+  #  7    0.13 ha  prob 0.78 (alta)  -12.98828, -70.52603  calidad baja
+  #  8    0.15 ha  prob 0.65 (media)  -12.97253, -70.50570  calidad baja
+  #  9    0.09 ha  prob 0.85 (alta)  -12.97494, -70.49682  calidad baja
+  # 10    0.09 ha  prob 0.81 (alta)  -12.96696, -70.52281  calidad baja
+  # 11    0.08 ha  prob 0.77 (alta)  -12.97778, -70.53638  calidad baja
+  # 12    0.07 ha  prob 0.85 (alta)  -12.96928, -70.51250  calidad baja
+
+Salida en outputs/predictions/v8a_huepetuhe_mineria/ (abrir detecciones.kml en Google Earth y panel.png)
+== v8a_prueba_tambopata 07:54:23
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+Escenas: 22 + 27; píxeles válidos 100%
+Sin Sentinel-1 VV+VH para 2024 o 2025 en esta zona: Image.select: Band pattern 'VH' was applied to an Image with no bands. See https://developers.google.com/earth-engine/gu
+FALLO v8a_prueba_tambopata
+== v8a_manu_intacto 07:57:54
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+Escenas: 16 + 28; píxeles válidos 100%
+Sentinel-1 2024 y 2025: píxeles sin dato 0.0%
+
+0 detecciones de confianza alta o media, 0 ha (0 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+
+Salida en outputs/predictions/v8a_manu_intacto/ (abrir detecciones.kml en Google Earth y panel.png)
+===== fin 2026-11-03 08:00:01

@@ -27,6 +27,8 @@ warnings.filterwarnings("ignore", category=UserWarning, module="pystac")
 
 STAC = "https://earth-search.aws.element84.com/v1"
 COLLECTION = "sentinel-2-c1-l2a"
+# respaldo para años sin reprocesar en c1, ej. 2022 en Madre de Dios
+FALLBACK = "sentinel-2-l2a"
 ASSETS = ["blue", "green", "red", "nir", "swir16", "swir22"]  # B2 B3 B4 B8 B11 B12
 SCL_OK = (4, 5, 6, 11)  # vegetación, suelo, agua, nieve (resto: nube, sombra, cirros, saturado, sin dato)
 SEASON = ("06-01", "09-30")
@@ -97,9 +99,16 @@ def load_season(x0: float, y1: float, crs: str, year: int, width: int = 257, hei
     xs = [x0, x0 + 10 * width]; ys = [y1 - 10 * height, y1]
     lons, lats = to_ll.transform([xs[0], xs[1], xs[0], xs[1]], [ys[0], ys[0], ys[1], ys[1]])
     bbox = [min(lons), min(lats), max(lons), max(lats)]
-    items = _client().search(collections=[COLLECTION], bbox=bbox,
-                             datetime=f"{year}-{season[0]}/{year}-{season[1]}",
-                             query={"eo:cloud_cover": {"lt": max_cloud}}).item_collection()
+    for col in (COLLECTION, FALLBACK):
+        items = _client().search(collections=[col], bbox=bbox,
+                                 datetime=f"{year}-{season[0]}/{year}-{season[1]}",
+                                 query={"eo:cloud_cover": {"lt": max_cloud}}).item_collection()
+        if len(items):
+            break
+    # sentinel-2-l2a ya trae restado el offset aunque sus metadatos digan -0.1, verificado contra GEE en 2022
+    offset = 0.0 if col == FALLBACK else -0.1
+    if col == FALLBACK:
+        print(f"Aviso: {year} sin escenas en {COLLECTION}, se usa {FALLBACK} ({len(items)} escenas)", flush=True)
     if len(items) == 0:
         return np.full((6, height, width), np.nan, np.float32), 0
     _configure_rio()
@@ -115,7 +124,7 @@ def load_season(x0: float, y1: float, crs: str, year: int, width: int = 257, hei
     for i, a in enumerate(ASSETS):
         v = torch.from_numpy(ds[a].values.view(np.int16)).to(dev).to(torch.int32) & 0xFFFF
         v = v.to(torch.float32)
-        v = torch.where((v > 0) & ok, v * 1e-4 - 0.1, torch.full_like(v, float("nan")))
+        v = torch.where((v > 0) & ok, v * 1e-4 + offset, torch.full_like(v, float("nan")))
         med[i] = _nanmedian_t(v).cpu().numpy()
         del v
     del ds, ok

@@ -234,7 +234,7 @@ def masks(a) -> None:
     m = m[(m.split == "train") & m.patch_id.isin(lab.index)].copy()
     m["label"] = m.patch_id.map(lab.label)
     m["origen"] = m.patch_id.map(lab.origen)
-    m = m[m.label != "dudoso"]
+    m = m[m.label.isin(["si"] if a.solo_si else ["si", "no", "otro"])]
     (ROOT / "labels_foto").mkdir(exist_ok=True)
     rows = []
     for r in m.itertuples():
@@ -313,6 +313,7 @@ def main() -> None:
     ap.add_argument("--ckpt", nargs="+", default=["outputs/v7c/checkpoints"])
     ap.add_argument("--split", default="test")
     ap.add_argument("--solo_usuario", action="store_true")
+    ap.add_argument("--solo_si", action="store_true")
     ap.add_argument("--base", default="data/processed/patches_metadata_v4.csv")
     ap.add_argument("--out", default="data/processed/patches_metadata_v9.csv")
     ap.add_argument("--name", default="mddfoto")

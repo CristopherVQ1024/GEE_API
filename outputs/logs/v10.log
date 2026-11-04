@@ -1,0 +1,30 @@
+===== 2026-11-03 14:13:36 mascaras y metadata v10
+               n    pos  noisy
+label origen                  
+si    usuario  2  0.001      0
+2 parches fotointerpretados + base data/processed/patches_metadata_v4.csv -> data/processed/patches_metadata_v10_tmp.csv
+                n     pos  noisy
+label origen                    
+si    usuario  11  0.0235      0
+11 parches fotointerpretados + base data/processed/patches_metadata_v10_tmp.csv -> data/processed/patches_metadata_v10.csv
+===== 14:13:37 entrenar v10 con data/processed/patches_metadata_v10.csv
+===== 14:42:40 evaluar v10
+===== 14:43:35 evaluar v9ctl
+== Madre de Dios, top100 (102 parches, 11 si) ==
+v7c: pooled 0.751 | rank-por-zona 0.769 | {'tambopata': 0.765, 'tahuamanu': 0.774}
+v10: pooled 0.711 | rank-por-zona 0.742 | {'tambopata': 0.765, 'tahuamanu': 0.722} | vs v7c dAUC=-0.041 [-0.117; +0.021] P(>=ref)=0.12
+v9ctl: pooled 0.683 | rank-por-zona 0.708 | {'tambopata': 0.758, 'tahuamanu': 0.667} | vs v7c dAUC=-0.066 [-0.196; +0.021] P(>=ref)=0.11
+
+== DETER test2026, top100 ==
+v7c: AUC 0.864
+v10: AUC 0.864 | vs v7c dAUC=+0.000 [-0.029; +0.030] P(>=ref)=0.51
+v9ctl: AUC 0.862 | vs v7c dAUC=-0.003 [-0.030; +0.024] P(>=ref)=0.42
+test: 29 parches, 8 sí, origen {'usuario': 29}
+v7c {'n': 29, 'pos': 8, 'auc': 0.821, 'auc_ic95': [0.6, 0.98], 'ap': 0.751, 'base': np.float64(0.276)}
+v10 {'n': 29, 'pos': 8, 'auc': 0.798, 'auc_ic95': [0.55, 0.97], 'ap': 0.695, 'base': np.float64(0.276)}
+v9ctl {'n': 29, 'pos': 8, 'auc': 0.762, 'auc_ic95': [0.49, 0.96], 'ap': 0.651, 'base': np.float64(0.276)}
+test: 62 parches, 9 sí, origen {'usuario': 62}
+v7c {'n': 62, 'pos': 9, 'auc': 0.803, 'auc_ic95': [0.67, 0.92], 'ap': 0.381, 'base': np.float64(0.145)}
+v10 {'n': 62, 'pos': 9, 'auc': 0.841, 'auc_ic95': [0.73, 0.93], 'ap': 0.394, 'base': np.float64(0.145)}
+v9ctl {'n': 62, 'pos': 9, 'auc': 0.864, 'auc_ic95': [0.77, 0.95], 'ap': 0.431, 'base': np.float64(0.145)}
+===== fin 14:45:10

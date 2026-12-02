@@ -1,0 +1,63 @@
+{
+ "nombre": "zona_m67p54_m12p07",
+ "centro": [
+  -67.53708,
+  -12.06887
+ ],
+ "lado_km": 5.12,
+ "anios": [
+  2024,
+  2025
+ ],
+ "escenas": [
+  20,
+  28
+ ],
+ "validos": 1.0,
+ "modelo": "outputs/v7c/checkpoints",
+ "umbral": 0.5,
+ "tta": false,
+ "n_detecciones": 0,
+ "n_baja_confianza": 0,
+ "area_detectada_ha": 0,
+ "cuadros_no_evaluables": 0,
+ "cuadros": [
+  {
+   "fila": 0,
+   "col": 0,
+   "ruido_dNDFI": 0.0183,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.082,
+   "frac_detectada": 0.0
+  },
+  {
+   "fila": 0,
+   "col": 1,
+   "ruido_dNDFI": 0.0207,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.135,
+   "frac_detectada": 0.0
+  },
+  {
+   "fila": 1,
+   "col": 0,
+   "ruido_dNDFI": 0.021,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.141,
+   "frac_detectada": 0.0
+  },
+  {
+   "fila": 1,
+   "col": 1,
+   "ruido_dNDFI": 0.0197,
+   "calidad": "ok",
+   "valido": 1.0,
+   "puntaje_top100": 0.151,
+   "frac_detectada": 0.0001
+  }
+ ],
+ "detecciones": []
+}

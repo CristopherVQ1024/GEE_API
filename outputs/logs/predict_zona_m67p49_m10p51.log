@@ -1,0 +1,10 @@
+Zona 5.12 km × 5.12 km en EPSG:32719; descargando Sentinel-2 2024 y 2025...
+Escenas: 23 + 28; píxeles válidos 100%
+
+4 detecciones de confianza alta o media, 0.41 ha (3 de confianza baja aparte); cuadros no evaluables por neblina: 0/4
+  #  1    0.24 ha  prob 0.77 (alta)  -10.49709, -67.49082  calidad ok
+  #  3    0.07 ha  prob 0.82 (alta)  -10.52671, -67.49255  calidad ok
+  #  4    0.05 ha  prob 0.76 (alta)  -10.50876, -67.46276  calidad ok
+  #  5    0.05 ha  prob 0.72 (media)  -10.49680, -67.48698  calidad ok
+
+Salida en outputs/predictions/zona_m67p49_m10p51/ (abrir detecciones.kml en Google Earth y panel.png)
